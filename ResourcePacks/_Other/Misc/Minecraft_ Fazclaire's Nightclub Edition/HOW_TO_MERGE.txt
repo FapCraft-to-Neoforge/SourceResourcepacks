@@ -1,0 +1,13 @@
+Как соединить 3 части обратно в один архив `Minecraft_ Fazclaire's Nightclub Edition.zip`:
+
+### Windows (CMD):
+Откройте командную строку (cmd) в этой папке и выполните:
+copy /b "Minecraft_ Fazclaire's Nightclub Edition.zip.001" + "Minecraft_ Fazclaire's Nightclub Edition.zip.002" + "Minecraft_ Fazclaire's Nightclub Edition.zip.003" "Minecraft_ Fazclaire's Nightclub Edition.zip"
+
+### Windows (PowerShell):
+Get-Content "Minecraft_ Fazclaire's Nightclub Edition.zip.001", "Minecraft_ Fazclaire's Nightclub Edition.zip.002", "Minecraft_ Fazclaire's Nightclub Edition.zip.003" -Encoding Byte -ReadCount 0 | Set-Content "Minecraft_ Fazclaire's Nightclub Edition.zip" -Encoding Byte
+
+### Linux / macOS:
+cat "Minecraft_ Fazclaire's Nightclub Edition.zip.00"* > "Minecraft_ Fazclaire's Nightclub Edition.zip"
+
+После объединения откройте получившийся `.zip` обычным архиватором (7-Zip / WinRAR / Проводник).
