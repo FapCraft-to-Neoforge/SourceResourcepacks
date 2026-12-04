@@ -1,0 +1,27 @@
+=== АНИМАЦИИ ПЕРСОНАЖА: Ellie ===
+Всего уникальных паков анимаций: 4
+============================================================
+
+[1] ellie for mating press.zip
+  Описание: Скин/модель: ellie for mating press | pack.mcmeta: "- Ellie New Design - by @nezyx"
+  Файлы анимаций: assets/sexmod/animations/ellie/ellie.animation.json
+  Содержимое анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: crouchidle, crouchwalk, fastwalk, ride, throwpearl, cowgirlslow2, cowgirlcum, missionary_slow
+  Источник(и): ResourcePackDS\Animation\ellie for mating press.zip
+
+[2] Ellie missionary by squat.zip
+  Описание: Скин/модель: Ellie missionary by squat (категория/путь: animations / Ellie / Ellie missionary by squat) | pack.mcmeta: "Ellie missionary by squat  by sneck4510"
+  Файлы анимаций: assets/sexmod/animations/ellie/ellie.animation.json
+  Содержимое анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, cowgirlslow2, cowgirlstart, cowgirlcum
+  Источник(и): ResourcePackDS\Animation\Ellie missionary by squat.zip | ResourcePackOld\animations\Ellie\Ellie missionary by squat\Ellie missionary by squat.zip | ResourcePackOld\OldOld\Ellie missionary by squat.zip
+
+[3] Ellie missionary replacement.zip
+  Описание: Скин/модель: Ellie missionary replacement | pack.mcmeta: "Spooning for Ellie | by Pera"
+  Файлы анимаций: assets/sexmod/animations/ellie/ellie.animation.json
+  Содержимое анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, crouchwalk, crouchidle, sitdownidle, cowgirlslow2, cowgirlstart, cowgirlcum, fastwalk
+  Источник(и): ResourcePackDS\New\Ellie missionary replacement.zip
+
+[4] Ellie new.zip
+  Описание: Скин/модель: Ellie new (категория/путь: animations / Ellie) | pack.mcmeta: "тестовая модель| by а кто создал я вам не скажу ЕЩКЕРЕ УУУ УУУУУУУУУУ FR"
+  Файлы анимаций: assets/sexmod/animations/ellie/ellie.animation.json
+  Содержимое анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, cowgirlslow2, cowgirlstart, cowgirlcum
+  Источник(и): ResourcePackOld\animations\Ellie\Ellie new

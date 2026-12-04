@@ -1,0 +1,26 @@
+=== СКИНЫ ПЕРСОНАЖА: Manglelie ===
+Всего уникальных скинов: 3
+============================================================
+
+[1] blaze galaht.zip
+  Описание: Скин/модель: blaze galaht | pack.mcmeta: "Galath and Manglelie as Blazes | by Resident Neco Arc"
+  Мульти-пак (персонажи): Galath, Manglelie
+  Ресурсы: текстур=1, моделей(.geo.json)=1, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 20; ключевые действия: cum, idle, walk, run, sit; примеры клипов: double_holding_slow3, double_holding_slow2, double_holding_slow1, double_holding_back, double_holding_hard1, double_holding_hard, double_holding_hard2, null
+  Источник(и): ResourcePackDS\downloads\galath\blaze galaht.zip | ResourcePackDS\downloads\jenny\blaze galaht.zip
+
+[2] Queen Marika And Miquella The Kind.zip
+  Описание: Скин/модель: Queen Marika And Miquella The Kind (категория/путь: Elden Ring / Galath) | pack.mcmeta: "**Queen Marika and Miquella The Kind** na Galath and Manglelie By **A2Br**"
+  Мульти-пак (персонажи): Galath, Manglelie
+  Ресурсы: текстур=1, моделей(.geo.json)=1, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 20; ключевые действия: cum, idle, walk, run, sit; примеры клипов: double_holding_slow3, double_holding_slow2, double_holding_slow1, double_holding_back, double_holding_hard1, double_holding_hard, double_holding_hard2, null
+  Источник(и): ResourcePackOld\Elden Ring\Galath\Queen Marika And Miquella The Kind.zip
+
+[3] Springtrap.zip
+  Описание: Скин/модель: Springtrap (категория/путь: Fazclaire's Nightclub Edition / manglelie / springtrap) | pack.mcmeta: "Springtrap by @A2BR"
+  Ресурсы: текстур=1, моделей(.geo.json)=1, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 20; ключевые действия: cum, idle, walk, run, sit; примеры клипов: double_holding_slow3, double_holding_slow2, double_holding_slow1, double_holding_back, double_holding_hard1, double_holding_hard, double_holding_hard2, double_holding_cum
+  Источник(и): ResourcePackOld\Fazclaire's Nightclub Edition\manglelie\springtrap\Springtrap

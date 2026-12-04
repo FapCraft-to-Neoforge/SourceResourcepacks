@@ -1,0 +1,146 @@
+=== СКИНЫ ПЕРСОНАЖА: Allie ===
+Всего уникальных скинов: 20
+============================================================
+
+[1] (3.2)Hexmother.zip
+  Описание: Скин/модель: (3.2)Hexmother | pack.mcmeta: "Allie is HexManiac(Mother) From pokemon - By A2br"
+  Ресурсы: текстур=4, моделей(.geo.json)=3, звуков=101
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 31; ключевые действия: deepthroat, cowgirl, cum, attack; примеры клипов: deepthroat_start, deepthroat_slow, deepthroat_fast, deepthroat_cum, summon, summon_sand, summon_normal, summon_normal_wait
+  Источник(и): ResourcePackDS\downloads\allie\(3.2)Hexmother.zip | ResourcePackDS\downloads\bee\(3.2)Hexmother.zip | ResourcePackDS\downloads\unsorted\(3.2)Hexmother.zip
+
+[2] (3.4)HexManiac.zip
+  Описание: Скин/модель: (3.4)HexManiac (категория/путь: Pokemon / HexManiac) | pack.mcmeta: "Allie is HexManiac  From pokemon - By A2br"
+  Ресурсы: текстур=3, моделей(.geo.json)=3, звуков=101
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 31; ключевые действия: deepthroat, cowgirl, cum, attack; примеры клипов: deepthroat_start, deepthroat_slow, deepthroat_fast, deepthroat_cum, deepthroat_prepare, deepthroat_normal_prepare, summon, summon_sand
+  Источник(и): ResourcePackOld\Pokemon\HexManiac\(3.4)HexManiac.zip
+
+[3] (fix2.0)Sadako.zip
+  Описание: Скин/модель: (fix2.0)Sadako (категория/путь: others / Sadako) | pack.mcmeta: "Yamamura Sadako - By A2BR"
+  Ресурсы: текстур=3, моделей(.geo.json)=3, звуков=101
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 31; ключевые действия: deepthroat, cowgirl, cum, attack; примеры клипов: deepthroat_start, deepthroat_slow, summon, summon_sand, summon_normal, summon_normal_wait, rich_normal, summon_wait
+  Источник(и): ResourcePackOld\others\Sadako\(fix2.0)Sadako.zip
+
+[4] Allie (2).zip
+  Описание: Скин/модель: Allie (2) | pack.mcmeta: "Bia as Bridget"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 31; ключевые действия: deepthroat, cowgirl, cum, attack; примеры клипов: deepthroat_start, deepthroat_slow, summon, summon_sand, summon_normal, summon_normal_wait, rich_normal, summon_wait
+  Источник(и): ResourcePackDS\downloads\allie\Allie (2).zip
+
+[5] Allie_Old_Version_Tailed.zip
+  Описание: Скин/модель: Allie Old Version Tailed | pack.mcmeta: "Old Allie Version (SlipperyT) by @soorata"
+  Ресурсы: текстур=3, моделей(.geo.json)=3, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 31; ключевые действия: deepthroat, cowgirl, cum, attack; примеры клипов: summon, summon_wait, summon_normal, summon_normal_wait, summon_sand, rich_normal, rich, deepthroat_start
+  Источник(и): ResourcePackWeb\Allie_Old_Version_Tailed.zip
+
+[6] haloweenie (3).zip
+  Описание: Скин/модель: haloweenie (3) (категория/путь: OldOld) | pack.mcmeta: "Changes all the girls into haloween costumes | by Resident Shiba"
+  Мульти-пак (персонажи): Allie, Bee, Bia, Ellie, Galath, Jenny, Luna
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 29; ключевые действия: deepthroat, cowgirl, cum, attack; примеры клипов: deepthroat_start, deepthroat_slow, summon, summon_sand, summon_normal, summon_normal_wait, rich_normal, summon_wait
+  Источник(и): ResourcePackDS\downloads\ellie\haloweenie (3).zip | ResourcePackOld\OldOld\haloweenie (3).zip
+
+[7] Lakitu.zip
+  Описание: Скин/модель: Lakitu (категория/путь: super mario / Lakitu) | pack.mcmeta: "Lakitu from Minus 8 | by Resident Neco-Arc"
+  Ресурсы: текстур=1, моделей(.geo.json)=1, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 29; ключевые действия: deepthroat, cowgirl, cum, attack; примеры клипов: deepthroat_start, deepthroat_slow, summon, summon_sand, summon_normal, summon_normal_wait, rich_normal, summon_wait
+  Источник(и): ResourcePackDS\New\Lakitu.zip | ResourcePackOld\super mario\Lakitu\Lakitu.zip
+
+[8] Marionette.zip
+  Описание: Скин/модель: Marionette (категория/путь: Fazclaire's Nightclub Edition / Allie / Marionette / Marionette) | pack.mcmeta: "Marionette > Allie - By @A2BR"
+  Ресурсы: текстур=3, моделей(.geo.json)=3, звуков=102
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 31; ключевые действия: deepthroat, cowgirl, cum, attack; примеры клипов: summon, summon_sand, summon_normal, summon_normal_wait, rich_normal, summon_wait, rich, attack0
+  Источник(и): ResourcePackOld\Fazclaire's Nightclub Edition\Allie\Marionette\Marionette\Marionette
+
+[9] Marionette_Dressed.zip
+  Описание: Скин/модель: Marionette Dressed (категория/путь: Fazclaire's Nightclub Edition / Allie / Marionette / Marionette Dressed) | pack.mcmeta: "Marionette > Allie - By JxstChloe & JeeJ0Leel"
+  Ресурсы: текстур=3, моделей(.geo.json)=3, звуков=188
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 29; ключевые действия: deepthroat, cowgirl, cum, attack; примеры клипов: deepthroat_start, deepthroat_slow, summon, summon_sand, summon_normal, summon_normal_wait, rich_normal, summon_wait
+  Источник(и): ResourcePackOld\Fazclaire's Nightclub Edition\Allie\Marionette\Marionette Dressed\Marionette_Dressed.zip
+
+[10] Marionette_Nude.zip
+  Описание: Скин/модель: Marionette Nude | pack.mcmeta: "Marionette > Allie - By ateus0533"
+  Ресурсы: текстур=3, моделей(.geo.json)=3, звуков=188
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 29; ключевые действия: deepthroat, cowgirl, cum, attack; примеры клипов: deepthroat_start, deepthroat_slow, summon, summon_sand, summon_normal, summon_normal_wait, rich_normal, summon_wait
+  Источник(и): ResourcePackDS\downloads\allie\Marionette_Nude.zip
+
+[11] Marionette_Nude_2.zip
+  Описание: Скин/модель: Marionette Nude (категория/путь: Fazclaire's Nightclub Edition / Allie / Marionette / Marionette Nude) | pack.mcmeta: "Marionette > Allie - By JxstChloe & JeeJ0Leel"
+  Ресурсы: текстур=3, моделей(.geo.json)=3, звуков=188
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 29; ключевые действия: deepthroat, cowgirl, cum, attack; примеры клипов: deepthroat_start, deepthroat_slow, summon, summon_sand, summon_normal, summon_normal_wait, rich_normal, summon_wait
+  Источник(и): ResourcePackOld\Fazclaire's Nightclub Edition\Allie\Marionette\Marionette Nude\Marionette_Nude.zip
+
+[12] Minotaur(NoFuta) (2).zip
+  Описание: Скин/модель: Minotaur(NoFuta) (2) | pack.mcmeta: "Minotaur girl for Allie - by JxstChloe"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=101
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 29; ключевые действия: deepthroat, cowgirl, cum, attack; примеры клипов: deepthroat_prepare, deepthroat_normal_prepare, deepthroat_start, deepthroat_slow, deepthroat_fast, deepthroat_cum, reverse_cowgirl_start, reverse_cowgirl_slow1
+  Источник(и): ResourcePackDS\downloads\allie\allie.zip::allie/Minotaur(NoFuta) (2).zip
+
+[13] Minotaur.zip
+  Описание: Скин/модель: Minotaur | pack.mcmeta: "Minotaur girl for Allie - by JxstChloe"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=101
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 29; ключевые действия: deepthroat, cowgirl, cum, attack; примеры клипов: deepthroat_prepare, deepthroat_normal_prepare, deepthroat_start, deepthroat_slow, deepthroat_fast, deepthroat_cum, reverse_cowgirl_start, reverse_cowgirl_slow1
+  Источник(и): ResourcePackDS\downloads\allie\allie.zip::allie/Minotaur.zip
+
+[14] minus8.zip
+  Описание: Скин/модель: minus8 (категория/путь: super mario / Minus 8 pack) | pack.mcmeta: "Koopa Girl from Minus 8 | by Resident Shiba"
+  Мульти-пак (персонажи): Allie, Bia, Jenny, Slime
+  Ресурсы: текстур=1, моделей(.geo.json)=1, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 29; ключевые действия: deepthroat, cowgirl, cum, attack; примеры клипов: deepthroat_start, deepthroat_slow, summon, summon_sand, summon_normal, summon_normal_wait, rich_normal, summon_wait
+  Источник(и): ResourcePackOld\super mario\Minus 8 pack\minus8.zip
+
+[15] nier_automata_2.zip
+  Описание: Скин/модель: nier automata 2 (категория/путь: Nier automata / nier_automata_2) | pack.mcmeta: "2B 2P and 9s from Nier Automata | by Resident Shiba and Киборг"
+  Мульти-пак (персонажи): Allie, Bia, Ellie, Jenny
+  Ресурсы: текстур=3, моделей(.geo.json)=3, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 29; ключевые действия: deepthroat, cowgirl, cum, attack; примеры клипов: deepthroat_start, deepthroat_slow, summon, summon_sand, summon_normal, summon_normal_wait, rich_normal, summon_wait
+  Источник(и): ResourcePackWeb\nier_automata_2.zip | ResourcePackOld\Nier automata\nier_automata_2\nier_automata_2.zip
+
+[16] p.zip
+  Описание: Скин/модель: p | pack.mcmeta: "made by shift_jm"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 31; ключевые действия: deepthroat, cowgirl, cum, attack; примеры клипов: deepthroat_start, deepthroat_slow, summon, summon_sand, summon_normal, summon_normal_wait, rich_normal, summon_wait
+  Источник(и): ResourcePackDS\downloads\allie\p.rar
+
+[17] Sadako.zip
+  Описание: Скин/модель: Sadako (категория/путь: others / Sadako) | pack.mcmeta: "Yamamura Sadako - By A2BR"
+  Ресурсы: текстур=3, моделей(.geo.json)=3, звуков=101
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 31; ключевые действия: deepthroat, cowgirl, cum, attack; примеры клипов: deepthroat_start, deepthroat_slow, summon, summon_sand, summon_normal, summon_normal_wait, rich_normal, summon_wait
+  Источник(и): ResourcePackDS\downloads\allie\Sadako.zip | ResourcePackDS\downloads\bee\Sadako.zip | ResourcePackOld\others\Sadako\Sadako.zip
+
+[18] SakadoYamamura.zip
+  Описание: Скин/модель: SakadoYamamura (категория/путь: OldOld) | pack.mcmeta: "Allie as Sadako Yamamura | By SushiSenju"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 31; ключевые действия: deepthroat, cowgirl, cum, attack; примеры клипов: deepthroat_start, deepthroat_slow, summon, summon_sand, summon_normal, summon_normal_wait, rich_normal, summon_wait
+  Источник(и): ResourcePackOld\OldOld\SakadoYamamura.zip | ResourcePackDS\downloads\allie\SakadoYamamura(2).zip
+
+[19] Star_Platinum_STABLEunzipv3.zip
+  Описание: Скин/модель: Star Platinum STABLEunzipv3 | pack.mcmeta: "Star Platinum by Ugolek"
+  Ресурсы: текстур=3, моделей(.geo.json)=4, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 31; ключевые действия: deepthroat, cowgirl, cum, attack; примеры клипов: deepthroat_start, deepthroat_slow, summon, summon_sand, summon_normal, summon_normal_wait, rich_normal, summon_wait
+  Источник(и): ResourcePackDS\downloads\jenny\Star_Platinum_STABLEunzipv3.zip
+
+[20] Tara Allie.zip
+  Описание: Скин/модель: Tara Allie (категория/путь: Brawl Stars / Tara) | pack.mcmeta: "Allie as Tara | by Kxmoda"
+  Ресурсы: текстур=3, моделей(.geo.json)=3, звуков=101
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 31; ключевые действия: deepthroat, cowgirl, cum, attack; примеры клипов: deepthroat_start, deepthroat_slow, deepthroat_fast, deepthroat_cum, deepthroat_prepare, deepthroat_normal_prepare, summon, summon_sand
+  Источник(и): ResourcePackOld\Brawl Stars\Tara\Tara Allie.zip

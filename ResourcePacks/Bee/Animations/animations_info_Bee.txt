@@ -1,0 +1,21 @@
+=== АНИМАЦИИ ПЕРСОНАЖА: Bee ===
+Всего уникальных паков анимаций: 3
+============================================================
+
+[1] Bee Anal.zip
+  Описание: Скин/модель: Bee Anal (категория/путь: animations / bee / Bee Anal) | pack.mcmeta: "Vaginal » Anal for Bee | by soorata_"
+  Файлы анимаций: assets/sexmod/animations/bee/bee.animation.json
+  Содержимое анимаций: всего клипов: 12; ключевые действия: cum, sex, idle, attack; примеры клипов: null, idle_has_chest, sex_slow, sex_fast, sex_cum, sex_start, throw_pearl, attack0
+  Источник(и): ResourcePackOld\animations\bee\Bee Anal\Bee Anal.zip
+
+[2] Bee_Anal.zip
+  Описание: Скин/модель: Bee Anal | pack.mcmeta: "Vaginal replaced with Anal for Bee | by @Soorata"
+  Файлы анимаций: assets/sexmod/animations/bee/bee.animation.json
+  Содержимое анимаций: всего клипов: 12; ключевые действия: cum, sex, idle, attack; примеры клипов: null, idle_has_chest, sex_slow, sex_fast, sex_cum, sex_start, throw_pearl, attack0
+  Источник(и): ResourcePackDS\Animation\Bee_Anal.zip
+
+[3] Tweaked Bee Animations.zip
+  Описание: Скин/модель: Tweaked Bee Animations (категория/путь: animations / bee / Tweaked Bee Animations) | pack.mcmeta: "Made By VietnameseHooper"
+  Файлы анимаций: assets/sexmod/animations/bee/bee.animation.json
+  Содержимое анимаций: всего клипов: 12; ключевые действия: cum, sex, idle, attack; примеры клипов: null, idle_has_chest, sex_slow, sex_fast, sex_start, sex_cum, throw_pearl, attack0
+  Источник(и): ResourcePackOld\animations\bee\Tweaked Bee Animations\Tweaked Bee Animations.zip | ResourcePackOld\animations\bee\Tweaked Bee Animations 2.0!\Tweaked Bee Animations.zip

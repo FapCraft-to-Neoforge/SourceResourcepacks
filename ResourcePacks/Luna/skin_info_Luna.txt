@@ -1,0 +1,164 @@
+=== СКИНЫ ПЕРСОНАЖА: Luna ===
+Всего уникальных скинов: 24
+============================================================
+
+[1] (1.5)(outfit1)Ilulu.zip
+  Описание: Скин/модель: (1.5)(outfit1)Ilulu | pack.mcmeta: "Luna as Ilulu(MaidDragon) - By A2"
+  Ресурсы: текстур=3, моделей(.geo.json)=1, звуков=161
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 34; ключевые действия: cum, idle, walk, run, attack, sit; примеры клипов: null, fly2, downed, start_fishing, idle_fishing, throw_away, eat_fishing, touch_boobs_slow
+  Источник(и): ResourcePackDS\downloads\luna\(1.5)(outfit1)Ilulu.zip
+
+[2] ankha.zip
+  Описание: Скин/модель: ankha (категория/путь: animal crossing / Luna / ankha) | pack.mcmeta: "Luna as Ankha Red Version from Animal Crossing | by Resident Shiba"
+  Ресурсы: текстур=1, моделей(.geo.json)=1, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 34; ключевые действия: cum, idle, walk, run, attack, sit; примеры клипов: null, head_pat, fly2, downed, start_fishing, idle_fishing, throw_away, eat_fishing
+  Источник(и): ResourcePackOld\animal crossing\Luna\ankha\ankha.zip
+
+[3] ankha_2.zip
+  Описание: Скин/модель: ankha (категория/путь: animal crossing / Luna / Luna as Ankha) | pack.mcmeta: "Luna as Ankha Red Version from Animal Crossing | by Resident Neco-Arc"
+  Ресурсы: текстур=1, моделей(.geo.json)=1, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 34; ключевые действия: cum, idle, walk, run, attack, sit; примеры клипов: null, head_pat, fly2, downed, start_fishing, idle_fishing, throw_away, eat_fishing
+  Источник(и): ResourcePackOld\animal crossing\Luna\Luna as Ankha\ankha.zip
+
+[4] ankhaboy.zip
+  Описание: Скин/модель: ankhaboy (категория/путь: animal crossing / Luna / ankhaboy) | pack.mcmeta: "Boyankha > Cat - By A2"
+  Ресурсы: текстур=1, моделей(.geo.json)=1, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 34; ключевые действия: cum, idle, walk, run, attack, sit; примеры клипов: null, head_pat, fly2, downed, start_fishing, idle_fishing, throw_away, eat_fishing
+  Источник(и): ResourcePackOld\animal crossing\Luna\ankhaboy\ankhaboy.zip | ResourcePackOld\animal crossing\Luna\ankhaboy\ankhaboy(1).zip
+
+[5] AnkhaChubby.zip
+  Описание: Скин/модель: AnkhaChubby (категория/путь: animal crossing / Luna / AnkhaChubby) | pack.mcmeta: "NewAnkha > Cat - By A2"
+  Ресурсы: текстур=1, моделей(.geo.json)=1, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 34; ключевые действия: cum, idle, walk, run, attack, sit; примеры клипов: null, head_pat, fly2, downed, start_fishing, idle_fishing, throw_away, eat_fishing
+  Источник(и): ResourcePackOld\animal crossing\Luna\AnkhaChubby\AnkhaChubby.zip
+
+[6] AnkhaGoth.zip
+  Описание: Скин/модель: AnkhaGoth | pack.mcmeta: "NewAnkha > Cat - By A2"
+  Ресурсы: текстур=1, моделей(.geo.json)=1, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 34; ключевые действия: cum, idle, walk, run, attack, sit; примеры клипов: null, head_pat, fly2, downed, start_fishing, idle_fishing, throw_away, eat_fishing
+  Источник(и): ResourcePackDS\downloads\luna\AnkhaGoth.zip
+
+[7] AnkhaGoth_2.zip
+  Описание: Скин/модель: AnkhaGoth (категория/путь: animal crossing / Luna / AnkhaGoth) | pack.mcmeta: "NewAnkha > Cat - By A2"
+  Ресурсы: текстур=1, моделей(.geo.json)=1, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 34; ключевые действия: cum, idle, walk, run, attack, sit; примеры клипов: null, head_pat, fly2, downed, start_fishing, idle_fishing, throw_away, eat_fishing
+  Источник(и): ResourcePackOld\animal crossing\Luna\AnkhaGoth\AnkhaGoth.zip
+
+[8] Chiku (FapNAF).zip
+  Описание: Скин/модель: Chiku (FapNAF) | pack.mcmeta: "(L_M_wA)ⒷⓎ GMANG"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 34; ключевые действия: cum, idle, walk, run, attack, sit; примеры клипов: null, head_pat, fly2, downed, start_fishing, idle_fishing, throw_away, eat_fishing
+  Источник(и): ResourcePackDS\New\Chiku (FapNAF).zip
+
+[9] chiku.zip
+  Описание: Скин/модель: chiku (категория/путь: Fazclaire's Nightclub Edition / Luna / Chiku) | pack.mcmeta: "Chiku by @A2BR"
+  Ресурсы: текстур=3, моделей(.geo.json)=1, звуков=161
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 34; ключевые действия: cum, idle, walk, run, attack, sit; примеры клипов: null, head_pat, fly2, downed, start_fishing, idle_fishing, throw_away, eat_fishing
+  Источник(и): ResourcePackOld\Fazclaire's Nightclub Edition\Luna\Chiku\chiku
+
+[10] depresso.zip
+  Описание: Скин/модель: depresso (категория/путь: Palworld / depresso) | pack.mcmeta: "Depresso Luna|by scy200"
+  Ресурсы: текстур=3, моделей(.geo.json)=1, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\Palworld\depresso\depresso.zip
+
+[11] Gawr_Gura.zip
+  Описание: Скин/модель: Gawr Gura | pack.mcmeta: "Luna » Gawr Gura by @soorata"
+  Ресурсы: текстур=3, моделей(.geo.json)=1, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 35; ключевые действия: cum, idle, walk, run, attack, sit; примеры клипов: null, head_pat, fly2, downed, start_fishing, idle_fishing, throw_away, eat_fishing
+  Источник(и): ResourcePackWeb\Gawr_Gura.zip
+
+[12] haloweenie (3).zip
+  Описание: Скин/модель: haloweenie (3) (категория/путь: OldOld) | pack.mcmeta: "Changes all the girls into haloween costumes | by Resident Shiba"
+  Мульти-пак (персонажи): Allie, Bee, Bia, Ellie, Galath, Jenny, Luna
+  Ресурсы: текстур=2, моделей(.geo.json)=1, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\ellie\haloweenie (3).zip | ResourcePackOld\OldOld\haloweenie (3).zip
+
+[13] Klee luna.zip
+  Описание: Скин/модель: Klee luna (категория/путь: Genshin Impact / Klee genshin impact) | pack.mcmeta: "qq742983355"
+  Ресурсы: текстур=2, моделей(.geo.json)=1, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\Genshin Impact\Klee genshin impact\Klee luna.zip
+
+[14] LeyLey.zip
+  Описание: Скин/модель: LeyLey | pack.mcmeta: "LeyLey - The Coffin of Andy & LeyLey| by 4dhyan"
+  Ресурсы: текстур=1, моделей(.geo.json)=1, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackWeb\LeyLey.zip
+
+[15] Luna_Natsuki.zip
+  Описание: Скин/модель: Luna Natsuki (категория/путь: Doki Doki Literature Club! / Luna_Natsuki) | pack.mcmeta: "Made By Playstation Enjoyer"
+  Ресурсы: текстур=1, моделей(.geo.json)=1, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\Doki Doki Literature Club!\Luna_Natsuki\Luna_Natsuki.zip
+
+[16] rebecca_bunny.zip
+  Описание: Скин/модель: rebecca bunny (категория/путь: cyberpunk edgerunners / Rebecca luna)
+  Ресурсы: текстур=2, моделей(.geo.json)=1, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 34; ключевые действия: cum, idle, walk, run, attack, sit; примеры клипов: null, head_pat, fly2, downed, start_fishing, idle_fishing, throw_away, eat_fishing
+  Источник(и): ResourcePackOld\cyberpunk edgerunners\Rebecca luna\rebecca_bunny.zip | ResourcePackOld\cyberpunk edgerunners\Rebecca luna\rebecca_bunny (1).zip
+
+[17] sopherina.zip
+  Описание: Скин/модель: sopherina | pack.mcmeta: "sopherina| by Toast"
+  Ресурсы: текстур=1, моделей(.geo.json)=1, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 34; ключевые действия: cum, idle, walk, run, attack, sit; примеры клипов: null, head_pat, fly2, sitting_intro, sitting_slow, sitting_fast, sitting_cum, downed
+  Источник(и): ResourcePackDS\New\sopherina.zip | ResourcePackWeb\sopherina.zip
+
+[18] Sun_Flower.zip
+  Описание: Скин/модель: Sun Flower | pack.mcmeta: "Sun Flower| by 4dhyan"
+  Ресурсы: текстур=1, моделей(.geo.json)=1, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\New\Sun_Flower.zip
+
+[19] sylveon_Luna.zip
+  Описание: Скин/модель: sylveon Luna (категория/путь: Pokemon / Luna) | pack.mcmeta: "Sylveon Luna"
+  Ресурсы: текстур=2, моделей(.geo.json)=1, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\Pokemon\Luna\sylveon_Luna
+
+[20] Temmie.zip
+  Описание: Скин/модель: Temmie (категория/путь: undertale-Deltarune / Luna / Temmie_Femboy & female / Temmie) | pack.mcmeta: "Temmie > Luna - By A2"
+  Ресурсы: текстур=3, моделей(.geo.json)=1, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 33; ключевые действия: cum, idle, walk, run, attack, sit; примеры клипов: null, head_pat, fly2, downed, start_fishing, idle_fishing, throw_away, eat_fishing
+  Источник(и): ResourcePackDS\downloads\luna\Temmie.zip | ResourcePackOld\undertale-Deltarune\Luna\Temmie_Femboy & female\Temmie\Temmie.zip
+
+[21] Temmie_Femboy.zip
+  Описание: Скин/модель: Temmie Femboy (категория/путь: undertale-Deltarune / Luna / Temmie_Femboy & female / Temmie_Femboy) | pack.mcmeta: "TemmieFemboy > Luna - By A2"
+  Ресурсы: текстур=3, моделей(.geo.json)=1, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 34; ключевые действия: cum, idle, walk, run, attack, sit; примеры клипов: null, head_pat, fly2, downed, start_fishing, idle_fishing, throw_away, eat_fishing
+  Источник(и): ResourcePackOld\undertale-Deltarune\Luna\Temmie_Femboy & female\Temmie_Femboy\Temmie_Femboy.zip
+
+[22] temu.zip
+  Описание: Скин/модель: temu | pack.mcmeta: "Luna as Ankha Red Version from Animal Crossing | by Resident Shiba"
+  Ресурсы: текстур=1, моделей(.geo.json)=1, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 34; ключевые действия: cum, idle, walk, run, attack, sit; примеры клипов: null, head_pat, fly2, downed, start_fishing, idle_fishing, throw_away, eat_fishing
+  Источник(и): ResourcePackDS\downloads\luna\temu.zip
+
+[23] Yuudachi.zip
+  Описание: Скин/модель: Yuudachi | pack.mcmeta: "§u Yuudachi| by 4shyan"
+  Ресурсы: текстур=17, моделей(.geo.json)=12, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: клипы не распознаны (возможно нестандартный или пустой JSON)
+  Источник(и): ResourcePackWeb\Yuudachi.zip
+
+[24] Zoologist.zip
+  Описание: Скин/модель: Zoologist (категория/путь: others / Zoologist(luna) Terraria) | pack.mcmeta: "Luna as Zoologist"
+  Ресурсы: текстур=1, моделей(.geo.json)=0, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\luna\Zoologist.zip | ResourcePackDS\downloads\slime\Zoologist.zip | ResourcePackOld\others\Zoologist(luna) Terraria\Zoologist(luna).zip

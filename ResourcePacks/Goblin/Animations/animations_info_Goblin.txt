@@ -1,0 +1,9 @@
+=== АНИМАЦИИ ПЕРСОНАЖА: Goblin ===
+Всего уникальных паков анимаций: 1
+============================================================
+
+[1] goblin missionary-692-1-1735448862.zip
+  Описание: Скин/модель: goblin missionary (категория/путь: animations / goblin / goblin missionary) | pack.mcmeta: "made by shift_jm. replace goblin's paizuri animation to missionary"
+  Файлы анимаций: assets/sexmod/animations/goblin/goblin.animation.json
+  Содержимое анимаций: всего клипов: 56; ключевые действия: paizuri, bj, cum, idle, walk, run, attack, sit, breed; примеры клипов: null, shoulder_idle, pick_up_1person, pick_up_3person, running, catch_1person, catch_3person, catch_1personBj
+  Источник(и): ResourcePackOld\animations\goblin\goblin missionary\goblin missionary-692-1-1735448862.rar

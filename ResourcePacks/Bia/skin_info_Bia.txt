@@ -1,0 +1,776 @@
+=== СКИНЫ ПЕРСОНАЖА: Bia ===
+Всего уникальных скинов: 115
+============================================================
+
+[1] (1.2)Fox(bia).zip
+  Описание: Скин/модель: (1.2)Fox(bia) | pack.mcmeta: "Bia as Fox| by A@2"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackDS\downloads\bia\(1.2)Fox(bia).zip
+
+[2] Ahsoka.zip
+  Описание: Скин/модель: Ahsoka (категория/путь: star wars / Ahsoka) | pack.mcmeta: "Ahsoka Tano for Bia - JxstChloe"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackDS\downloads\bia\Ahsoka.zip | ResourcePackOld\star wars\Ahsoka\Ahsoka.zip
+
+[3] Ai_Hoshino.zip
+  Описание: Скин/модель: Ai Hoshino | pack.mcmeta: "Ai Hoshino for Bia - JxstChloe"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 43; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: icon_test2, attack0, attack1, attack2, ride, downed, throwpearl, null
+  Источник(и): ResourcePackDS\downloads\bia\Ai_Hoshino.zip | ResourcePackDS\downloads\bia\Ai_Hoshino(2).zip
+
+[4] Alien.zip
+  Описание: Скин/модель: Alien | pack.mcmeta: "Alien| by Toast"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\New\Alien.zip | ResourcePackWeb\Alien.zip
+
+[5] Alya_1.0F.zip
+  Описание: Скин/модель: Alya 1.0F | pack.mcmeta: "Alya | by JIu4uHyC and Toast"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\New\Alya_1.0F.zip
+
+[6] amber green model-695-1-1735461995.zip
+  Описание: Скин/модель: amber green | pack.mcmeta: "made by Shift_JM"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackDS\downloads\bia\amber green model-695-1-1735461995.rar
+
+[7] amogus-568-1-1718027119.zip
+  Описание: Скин/модель: amogus (категория/путь: others / red crewmate model for bia) | pack.mcmeta: "made by Shift_JM, amogus, SUS"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackOld\others\red crewmate model for bia\amogus-568-1-1718027119.rar
+
+[8] Antikek.zip
+  Описание: Скин/модель: Antikek | pack.mcmeta: "AntiKek| by Toast"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackDS\downloads\bia\Antikek.zip
+
+[9] Arlecchino_Bia_Toast.zip
+  Описание: Скин/модель: Arlecchino Bia Toast (категория/путь: Genshin Impact / Bia / Arlecchino_Bia_) | pack.mcmeta: "Arlecchino| by Toast"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackDS\downloads\bia\Arlecchino_Bia_Toast.zip | ResourcePackWeb\Arlecchino_Bia_Toast.zip | ResourcePackOld\Genshin Impact\Bia\Arlecchino_Bia_\Arlecchino_Bia_.zip
+
+[10] assets.zip
+  Описание: Скин/модель: assets (категория/путь: OldOld) | pack.mcmeta: "Bia as Mimi | by My Honest Reaction"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 39; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackOld\OldOld\assets.rar
+
+[11] Axolotl (2).zip
+  Описание: Скин/модель: Axolotl (2) | pack.mcmeta: "Bia as Axolotl  | by aka10049tonoob"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackDS\downloads\bia\Axolotl (2).zip
+
+[12] bee outfit for bia-731-1-1736316936.zip
+  Описание: Скин/модель: bee outfit
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\bia\bee outfit for bia-731-1-1736316936.rar
+
+[13] Bia CUMINFLATION.zip
+  Описание: Скин/модель: Bia CUMINFLATION (категория/путь: animations / Bia / Bia Cuminflation) | pack.mcmeta: "Bia Cuminflation on all animations (base model) by sneck4510"
+  Ресурсы: текстур=0, моделей(.geo.json)=1, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackDS\Animation\Bia CUMINFLATION.zip | ResourcePackOld\animations\Bia\Bia Cuminflation\Bia CUMINFLATION.zip
+
+[14] Bia Tsukino.zip
+  Описание: Скин/модель: Bia Tsukino (категория/путь: others / Bia Tsukino) | pack.mcmeta: "By VyP3X_art"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 40; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, null, fhappy, backwards_walk, anal_wait, fastwalk, fly2, talk_horny
+  Источник(и): ResourcePackOld\others\Bia Tsukino\Bia Tsukino.zip
+
+[15] BIA X ALLIE.zip
+  Описание: Скин/модель: BIA X ALLIE (категория/путь: animations / Bia / BIA X ALLIE(Bia Model)) | pack.mcmeta: "BIA X Allie(Doggy) by Sneck4510"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=8
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackOld\animations\Bia\BIA X ALLIE(Bia Model)\BIA X ALLIE.zip
+
+[16] Bia_as_Mimi.zip
+  Описание: Скин/модель: Bia as Mimi (категория/путь: OldOld) | pack.mcmeta: "Bia as Mimi | by My Honest Reaction"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\OldOld\Bia_as_Mimi.zip
+
+[17] Bia_Ayanami_Rei_BY_URTFF7.zip
+  Описание: Скин/модель: Bia Ayanami Rei BY URTFF7 | pack.mcmeta: "Ayanami Rei Bia by URTFF7"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\New\Bia_Ayanami_Rei_BY_URTFF7.zip
+
+[18] Bia_BJ_Doggy.zip
+  Описание: Скин/модель: Bia BJ Doggy | pack.mcmeta: "Doggy replaced with Blowjob for Bia | by Sorata"
+  Ресурсы: текстур=2, моделей(.geo.json)=1, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackDS\Animation\Bia_BJ_Doggy.zip
+
+[19] Bia_BlowJob.zip
+  Описание: Скин/модель: Bia BlowJob (категория/путь: animations / Bia / Bia BlowJob) | pack.mcmeta: "Doggy » Blowjob for Bia | by @soorata"
+  Ресурсы: текстур=2, моделей(.geo.json)=1, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackDS\Animation\Bia_BlowJob.zip | ResourcePackOld\animations\Bia\Bia BlowJob\Bia_BlowJob.zip
+
+[20] bia_Boyfriend.zip
+  Описание: Скин/модель: bia Boyfriend (категория/путь: others / bia_Boyfriend) | pack.mcmeta: "bia Boyfriend for Bia by Sneck4510"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\others\bia_Boyfriend\bia_Boyfriend.zip
+
+[21] Bia_Flareon.zip
+  Описание: Скин/модель: Bia Flareon (категория/путь: Pokemon / Bia / Bia_Flareon) | pack.mcmeta: "Flaremon или как там его"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\Pokemon\Bia\Bia_Flareon\Bia_Flareon.zip
+
+[22] Bia_Mumei_Final (2).zip
+  Описание: Скин/модель: Bia Mumei Final (2) | pack.mcmeta: "Bia  as  Hololive EN Council's  Nanashi Mumei  , by  Bnthg"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\bia\Bia_Mumei_Final (2).zip
+
+[23] bia_niko.zip
+  Описание: Скин/модель: bia niko (категория/путь: others / niko) | pack.mcmeta: "bia niko for Bia by Sneck"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\others\niko\bia_niko.zip
+
+[24] Bia_Reskin_v2 (1).zip
+  Описание: Скин/модель: Bia Reskin v2 (1) | pack.mcmeta: "Mimi for Bia"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: anal_fast, anal_start, anal_slow, anal_cum, attack0, attack1, attack2, ride
+  Источник(и): ResourcePackDS\New\Bia_Reskin_v2 (1).zip | ResourcePackWeb\Bia_Reskin_v2_(1).zip
+
+[25] Bia_Reskin_v2.zip
+  Описание: Скин/модель: Bia Reskin v2 | pack.mcmeta: "Bia Reskin V2 Made by Murka Fixed By SandyMandy"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: anal_fast, anal_start, anal_slow, anal_cum, attack0, attack1, attack2, ride
+  Источник(и): ResourcePackDS\downloads\bia\Bia_Reskin_v2.zip
+
+[26] BIA_X_JENNY.zip
+  Описание: Скин/модель: BIA X JENNY (категория/путь: animations / Bia / BIA X JENNY (Bia Model)) | pack.mcmeta: "BIA X JENNY(Doggy) by Sneck4510"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=8
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackWeb\BIA_X_JENNY.zip | ResourcePackOld\animations\Bia\BIA X JENNY (Bia Model)\BIA X JENNY.zip
+
+[27] BiaShygirl.zip
+  Описание: Скин/модель: BiaShygirl (категория/путь: super mario / BiaShygirl) | pack.mcmeta: "Shygirl for Bia by ToniGVN"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 39; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackOld\super mario\BiaShygirl\BiaShygirl.rar
+
+[28] BiaShygirl_2.zip
+  Описание: Скин/модель: BiaShygirl (категория/путь: super mario / BiaShygirl Blue) | pack.mcmeta: "Shygirl for Bia by ToniGVN"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 39; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackOld\super mario\BiaShygirl Blue\BiaShygirl
+
+[29] big希尔薇.zip
+  Описание: Скин/модель: big希尔薇 (категория/путь: others / Sylvie) | pack.mcmeta: "Sylvie| by 4shyan"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\others\Sylvie\big希尔薇.zip
+
+[30] big纳希妲.zip
+  Описание: Скин/модель: big纳希妲 | pack.mcmeta: "购买联系全网低价qq742983355"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\New\big纳希妲.zip | ResourcePackWeb\big纳希妲.zip
+
+[31] Bonfie (FapNAF).zip
+  Описание: Скин/модель: Bonfie (FapNAF) | pack.mcmeta: "(B_M_wA)ⒷⓎ GMANG"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackDS\New\Bonfie (FapNAF).zip
+
+[32] Bonfie Bia.zip
+  Описание: Скин/модель: Bonfie Bia (категория/путь: Fazclaire's Nightclub Edition / Bia / Bonfiee) | pack.mcmeta: "Bonfie By @A2BR"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=35
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackDS\downloads\bia\Bonfie Bia.zip | ResourcePackOld\Fazclaire's Nightclub Edition\Bia\Bonfiee\Bonfie
+
+[33] Boobsaur.zip
+  Описание: Скин/модель: Boobsaur (категория/путь: Pokemon / Bia / Boobsaur) | pack.mcmeta: "Boobasaur by Mozo"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackOld\Pokemon\Bia\Boobsaur\Boobsaur.zip
+
+[34] BPanda.zip
+  Описание: Скин/модель: BPanda | pack.mcmeta: "Bia as Panda | by @aka10049tochujinoob"
+  Ресурсы: текстур=1, моделей(.geo.json)=0, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\bia\BPanda.zip
+
+[35] Bridget boy.zip
+  Описание: Скин/модель: Bridget boy (категория/путь: others / Bridget) | pack.mcmeta: "Bia as Bridget"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackOld\others\Bridget\Bridget boy.zip
+
+[36] Bridget_-_Girl.zip
+  Описание: Скин/модель: Bridget - Girl (категория/путь: others / Bridget) | pack.mcmeta: "Bia as Bridget"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackOld\others\Bridget\Bridget_-_Girl.zip
+
+[37] Cattail!!.zip
+  Описание: Скин/модель: Cattail!! (категория/путь: plants vs zombie / KoshkaBia) | pack.mcmeta: "Made by Core, Discord: coreaok"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\New\Cattail!!.zip | ResourcePackWeb\Cattail!!.zip | ResourcePackOld\plants vs zombie\KoshkaBia\KoshkaBia.zip
+
+[38] Cheshire_dress.zip
+  Описание: Скин/модель: Cheshire dress (категория/путь: blacksouls / Bia / Cheshire) | pack.mcmeta: "{     "pack": {         "pack_format": 3,         "description": "By Doidolist Dress version"     } }"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=19
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\New\Cheshire_dress.zip | ResourcePackOld\blacksouls\Bia\Cheshire\Cheshire.zip
+
+[39] Cheshire_suit.zip
+  Описание: Скин/модель: Cheshire suit | pack.mcmeta: "{     "pack": {         "pack_format": 3,         "description": "By Doidolist Suit version"     } }"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=19
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\New\Cheshire_suit.zip
+
+[40] chica.zip
+  Описание: Скин/модель: chica | pack.mcmeta: "Bia as Chica Made by §v@Franz"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackDS\downloads\bia\chica.zip
+
+[41] chuchu assets.zip
+  Описание: Скин/модель: chuchu assets
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackDS\downloads\bia\chuchu assets.zip
+
+[42] cult_of_the_lamb.zip
+  Описание: Скин/модель: cult of the lamb (категория/путь: others / cult of the lamb) | pack.mcmeta: "Bia as Kebab | by My Honest Reaction"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\others\cult of the lamb\cult_of_the_lamb.zip
+
+[43] deco27toastFIX.zip
+  Описание: Скин/модель: deco27toastFIX | pack.mcmeta: "Rabbit| by Toast"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, headpat, attack1, attack2, ride, downed, throwpearl, null
+  Источник(и): ResourcePackDS\New\deco27toastFIX.zip
+
+[44] Ellen Joe.zip
+  Описание: Скин/модель: Ellen Joe (категория/путь: zenless zone zero / Ellen Joe bia) | pack.mcmeta: "Bia as Ellen Joe | by Kxmoda"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=35
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackDS\New\Ellen Joe.zip | ResourcePackOld\zenless zone zero\Ellen Joe bia\Ellen Joe.zip
+
+[45] female_Asriel.zip
+  Описание: Скин/модель: female Asriel (категория/путь: undertale-Deltarune / Bia / female_Asriel) | pack.mcmeta: "Made By Playstation Enjoyer"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\bia\female_Asriel.zip | ResourcePackOld\undertale-Deltarune\Bia\female_Asriel\female_Asriel.zip
+
+[46] Female_Rambley_Bia_v1.1.zip
+  Описание: Скин/модель: Female Rambley Bia v1.1 (категория/путь: others / Bia Rambley (Male & Female)) | pack.mcmeta: "By VyP3X_art"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, throwpearl, null, fhappy, backwards_walk, bowcharge
+  Источник(и): ResourcePackOld\others\Bia Rambley (Male & Female)\Female_Rambley_Bia_v1.1.zip
+
+[47] Female_Rambley_for_Bia.zip
+  Описание: Скин/модель: Female Rambley | pack.mcmeta: "By VyP3X_art"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, null, fhappy, backwards_walk, anal_wait, fastwalk, fly2, talk_horny
+  Источник(и): ResourcePackWeb\Female_Rambley_for_Bia.zip
+
+[48] fixed.zip
+  Описание: Скин/модель: fixed (категория/путь: Doki Doki Literature Club! / Sayori) | pack.mcmeta: "fixed"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\Doki Doki Literature Club!\Sayori\fixed.zip
+
+[49] foxymimebia (1).zip
+  Описание: Скин/модель: foxymimebia (1) | pack.mcmeta: "Bia as a Foxy Mime | by Resident Neco-Arc"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackDS\New\foxymimebia (1).zip | ResourcePackDS\downloads\bia\foxymimebia (1) (1).zip
+
+[50] FrierenUnstable.zip
+  Описание: Скин/модель: FrierenUnstable | pack.mcmeta: "Frieren Bia by THE UGOLEK"
+  Ресурсы: текстур=2, моделей(.geo.json)=3, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\New\FrierenUnstable.zip | ResourcePackWeb\FrierenUnstable.zip
+
+[51] Furina.zip
+  Описание: Скин/модель: Furina (категория/путь: Genshin Impact / Bia / Furina) | pack.mcmeta: "Furina| by Toast"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\New\Furina.zip | ResourcePackDS\downloads\jenny\Furina-Jenny-Mod-Model.zip | ResourcePackWeb\Furina.zip
+
+[52] Goomba hoodless version.zip
+  Описание: Скин/модель: Goomba hoodless version (категория/путь: super mario / Bia as a Goomba from -8) | pack.mcmeta: "Bia as Goomba from Minus8 Hoodless ver | by Resident Neco-Arc"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackOld\super mario\Bia as a Goomba from -8\Goomba hoodless version.zip
+
+[53] Goomba.zip
+  Описание: Скин/модель: Goomba (категория/путь: super mario / Bia as a Goomba from -8) | pack.mcmeta: "Bia as Goomba from Minus8 | by Resident Shiba"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackOld\super mario\Bia as a Goomba from -8\Goomba.zip
+
+[54] Gris.zip
+  Описание: Скин/модель: Gris | pack.mcmeta: "Gris | by Ichi"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackWeb\Gris.zip
+
+[55] haloweenie (3).zip
+  Описание: Скин/модель: haloweenie (3) (категория/путь: OldOld) | pack.mcmeta: "Changes all the girls into haloween costumes | by Resident Shiba"
+  Мульти-пак (персонажи): Allie, Bee, Bia, Ellie, Galath, Jenny, Luna
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\ellie\haloweenie (3).zip | ResourcePackOld\OldOld\haloweenie (3).zip
+
+[56] Hatsune Mika (1).zip
+  Описание: Скин/модель: Hatsune Mika (1) | pack.mcmeta: "Rabbit| by _bardyur_21"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackDS\New\Hatsune Mika (1).zip
+
+[57] Hatsune Mika-bikini.zip
+  Описание: Скин/модель: Hatsune Mika-bikini | pack.mcmeta: "Rabbit| by _bardyur_21"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackDS\New\Hatsune Mika-bikini.zip
+
+[58] Hatsune Mika-golaya.zip
+  Описание: Скин/модель: Hatsune Mika-golaya | pack.mcmeta: "Rabbit| by _bardyur_21"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackDS\New\Hatsune Mika-golaya.zip
+
+[59] Hatsune Mika.zip
+  Описание: Скин/модель: Hatsune Mika | pack.mcmeta: "Rabbit| by bandryut"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackDS\New\Hatsune Mika.zip
+
+[60] hornet_hollowknight.zip
+  Описание: Скин/модель: hornet hollowknight (категория/путь: hollowknight / hornet_hollowknight Bia) | pack.mcmeta: "Bia as Hornet | by scy200"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\hollowknight\hornet_hollowknight Bia\hornet_hollowknight.zip
+
+[61] Hoshim_Miyabi.zip
+  Описание: Скин/модель: Hoshim Miyabi | pack.mcmeta: "Hoshimi Miyabi Bia by THE UGOLEK and FRE@K"
+  Ресурсы: текстур=2, моделей(.geo.json)=3, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\New\Hoshim_Miyabi.zip
+
+[62] Hu_Tao_Bia_Toast.zip
+  Описание: Скин/модель: Hu Tao Bia Toast (категория/путь: Genshin Impact / Bia / Hu_Tao) | pack.mcmeta: "Hu_tao| by Toast"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: sitdown, sitdownidle, prone_doggy_intro, prone_doggy_insert, prone_doggy_soft, prone_doggy_hard1, prone_doggy_hard2, prone_doggy_hard3
+  Источник(и): ResourcePackDS\downloads\bia\Hu_Tao_Bia_Toast.zip | ResourcePackDS\downloads\ellie\Hu_Tao_Bia_Toast.zip | ResourcePackOld\Genshin Impact\Bia\Hu_Tao\Hu_Tao_Bia_Toast.zip
+
+[63] Infested_Bia.zip
+  Описание: Скин/модель: Infested Bia | pack.mcmeta: "Bia » Infested Bia by @soorata"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackDS\downloads\bia\Infested_Bia.zip
+
+[64] Isabelle (Animal Crossing).zip
+  Описание: Скин/модель: Isabelle (Animal Crossing) (категория/путь: animal crossing / Isabelle (Animal Crossing) Bia) | pack.mcmeta: "Bia » Isabelle (Animal Crossing) | by soorata_"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=33
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 82; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackDS\downloads\bia\Isabelle (Animal Crossing).zip | ResourcePackDS\New\Isabelle (Animal Crossing).zip | ResourcePackWeb\Isabelle_(Animal_Crossing).zip
+
+[65] Isha_for_Bia.zip
+  Описание: Скин/модель: Isha | pack.mcmeta: "Isha from Mystical Mushrooms | By VyP3X_art"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackWeb\Isha_for_Bia.zip
+
+[66] Kimi_ver_5.4.zip
+  Описание: Скин/модель: Kimi ver 5.4 | pack.mcmeta: "HAMIKO"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 40; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackDS\New\Kimi_ver_5.4.zip
+
+[67] Kit_Gameoverse_Bia.zip
+  Описание: Скин/модель: Kit Gameoverse Bia | pack.mcmeta: "[{'text': 'Kit Gameoverse', 'color': 'yellow', 'bold': True}, {'text': ': By ', 'color': 'white'}, {'text': '4f4f', 'col"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=3
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, fhappy, anal_prepare
+  Источник(и): ResourcePackDS\New\Kit_Gameoverse_Bia.zip | ResourcePackWeb\Kit_Gameoverse_Bia.zip
+
+[68] Kuruminha.zip
+  Описание: Скин/модель: Kuruminha | pack.mcmeta: "Kuruminha by Mozo"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackDS\New\Kuruminha.zip
+
+[69] Leaf.zip
+  Описание: Скин/модель: Leaf (категория/путь: blacksouls / Bia / Leaf) | pack.mcmeta: "By Doidolist"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\bia\Leaf.zip | ResourcePackOld\blacksouls\Bia\Leaf\Leaf.zip
+
+[70] Lopunny.zip
+  Описание: Скин/модель: Lopunny (категория/путь: Pokemon / Bia / Lopunny) | pack.mcmeta: "Bia » Lopunny (from Pokemon) by @soorata"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackOld\Pokemon\Bia\Lopunny\Lopunny.zip
+
+[71] LucarioM_1.3.zip
+  Описание: Скин/модель: LucarioM 1.3 (категория/путь: Pokemon / Bia / LucarioM) | pack.mcmeta: "Lucario Special Edition - Bia - By A2"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: strip, attack0, attack1, attack2, ride, downed, throwpearl, null
+  Источник(и): ResourcePackOld\Pokemon\Bia\LucarioM\LucarioM_1.3.zip
+
+[72] luna瓦雷莎.zip
+  Описание: Скин/модель: luna瓦雷莎 | pack.mcmeta: "Vare| by 4shyan"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackWeb\luna瓦雷莎.zip
+
+[73] MasyunaForBia.zip
+  Описание: Скин/модель: Masyuna | pack.mcmeta: "Masyuna for Bia. By Ugolek and Papyrus"
+  Ресурсы: текстур=2, моделей(.geo.json)=3, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: anal_fast, anal_start, anal_slow, anal_cum, attack0, attack1, attack2, ride
+  Источник(и): ResourcePackDS\New\MasyunaForBia.zip
+
+[74] Megumin.zip
+  Описание: Скин/модель: Megumin | pack.mcmeta: "Bia to Megumin | by Fre@k"
+  Ресурсы: текстур=2, моделей(.geo.json)=3, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackDS\New\Megumin.zip
+
+[75] Melodie.zip
+  Описание: Скин/модель: Melodie (категория/путь: Brawl Stars / MelodieSifMelodie as Bia) | pack.mcmeta: "Bia as Melodie | by Kxmoda"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackOld\Brawl Stars\MelodieSifMelodie as Bia\Melodie.zip | ResourcePackOld\Brawl Stars\Melody BS\Melody BS.zip | ResourcePackDS\New\Melodie (1).zip
+
+[76] Meru.zip
+  Описание: Скин/модель: Meru | pack.mcmeta: "Bia » Meru The Succubus by @soorata"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackDS\downloads\jenny\Meru.zip
+
+[77] Millie.zip
+  Описание: Скин/модель: Millie | pack.mcmeta: "Bia as Millie from Hellavu Boss | by Resident Shiba"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackDS\downloads\jenny\Millie.zip
+
+[78] Mimi for Bia.zip
+  Описание: Скин/модель: Mimi | pack.mcmeta: "Made by Core, Discord: gers5529"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\New\Mimi for Bia.zip | ResourcePackWeb\Mimi_for_Bia.zip
+
+[79] minus8.zip
+  Описание: Скин/модель: minus8 (категория/путь: super mario / Minus 8 pack) | pack.mcmeta: "Koopa Girl from Minus 8 | by Resident Shiba"
+  Мульти-пак (персонажи): Allie, Bia, Jenny, Slime
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackOld\super mario\Minus 8 pack\minus8.zip
+
+[80] Misaka.zip
+  Описание: Скин/модель: Misaka | pack.mcmeta: "Misaka| by Toast"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackDS\downloads\bia\Misaka.zip | ResourcePackDS\New\Misaka.zip
+
+[81] Nayuta__Chainsaw_Man_.zip
+  Описание: Скин/модель: Nayuta  Chainsaw Man | pack.mcmeta: "Bia as Nayuta | by Ghost"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: anal_cum, strip, attack0, attack1, attack2, ride, downed, throwpearl
+  Источник(и): ResourcePackDS\downloads\bia\Nayuta__Chainsaw_Man_.zip
+
+[82] Neco Arc.zip
+  Описание: Скин/модель: Neco Arc | pack.mcmeta: "Neco-Arc|by Fre@k"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackDS\downloads\bia\Neco Arc.zip | ResourcePackDS\New\Neco Arc.zip
+
+[83] nier_automata_2.zip
+  Описание: Скин/модель: nier automata 2 (категория/путь: Nier automata / nier_automata_2) | pack.mcmeta: "2B 2P and 9s from Nier Automata | by Resident Shiba and Киборг"
+  Мульти-пак (персонажи): Allie, Bia, Ellie, Jenny
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackWeb\nier_automata_2.zip | ResourcePackOld\Nier automata\nier_automata_2\nier_automata_2.zip
+
+[84] Noobia.zip
+  Описание: Скин/модель: Noobia | pack.mcmeta: "Noobia | by @s8duoX Custom Animations"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackDS\New\Noobia.zip | ResourcePackWeb\Noobia.zip
+
+[85] Noobia_2.zip
+  Описание: Скин/модель: Noobia (категория/путь: others / Noobia + Alt) | pack.mcmeta: "Noobia | by @s8duoX Custom Animations"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackOld\others\Noobia + Alt\Noobia.zip
+
+[86] NoobiaALT.zip
+  Описание: Скин/модель: NoobiaALT | pack.mcmeta: "Noobia ALT | by @s8duoX Custom Animations"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackDS\downloads\bia\NoobiaALT.zip
+
+[87] NoobiaAlt_2.zip
+  Описание: Скин/модель: NoobiaAlt (категория/путь: others / Noobia + Alt) | pack.mcmeta: "Noobia ALT | by @s8duoX Custom Animations"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackOld\others\Noobia + Alt\NoobiaAlt.zip
+
+[88] Ori for Bia.zip
+  Описание: Скин/модель: Ori (категория/путь: others / Ori for Bia) | pack.mcmeta: "By VyP3X_art"
+  Ресурсы: текстур=4, моделей(.geo.json)=2, звуков=35
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, throwpearl, null, fhappy, backwards_walk, bowcharge
+  Источник(и): ResourcePackOld\others\Ori for Bia\Ori for Bia.zip
+
+[89] Peridot.zip
+  Описание: Скин/модель: Peridot | pack.mcmeta: "{     "pack": {         "pack_format": 3,         "description": "Bia Reskined to Peridot  By @TempGui2"     } }"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=34
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackDS\downloads\bia\Peridot.zip
+
+[90] Power.zip
+  Описание: Скин/модель: Power | pack.mcmeta: "Power - Bia - By A2"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackDS\New\Power.zip
+
+[91] Rambley for Bia.zip
+  Описание: Скин/модель: Rambley (категория/путь: others / Bia Rambley (Male & Female)) | pack.mcmeta: "By VyP3X_art"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=35
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, throwpearl, null, fhappy, backwards_walk, bowcharge
+  Источник(и): ResourcePackOld\others\Bia Rambley (Male & Female)\Rambley for Bia.zip
+
+[92] RavenTeamLeaderV2.zip
+  Описание: Скин/модель: RavenTeamLeaderV2 (категория/путь: fortnite / Raven Team Leader V2) | pack.mcmeta: "Raven Team Leader v2 | By VyP3X"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=35
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackOld\fortnite\Raven Team Leader V2\RavenTeamLeaderV2.zip
+
+[93] Rebecca.zip
+  Описание: Скин/модель: Rebecca (категория/путь: cyberpunk edgerunners / Rebecca) | pack.mcmeta: "Bia as Rebecca (Cyberpunk) by @soorata"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackOld\cyberpunk edgerunners\Rebecca\Rebecca.zip
+
+[94] Rebecca_-_No_Jacket.zip
+  Описание: Скин/модель: Rebecca - No Jacket (категория/путь: cyberpunk edgerunners / Rebecca) | pack.mcmeta: "Bia as Rebecca (Cyberpunk) by @soorata"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackOld\cyberpunk edgerunners\Rebecca\Rebecca_-_No_Jacket.zip
+
+[95] Recluse.zip
+  Описание: Скин/модель: Recluse | pack.mcmeta: "By Babka"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\New\Recluse.zip
+
+[96] rouge-bia.zip
+  Описание: Скин/модель: rouge-bia (категория/путь: Sonic / Bia as Rouge the Bat) | pack.mcmeta: "Bia as Rouge from Sonic  | by Resident Neco-Arc"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\Sonic\Bia as Rouge the Bat\rouge-bia.zip
+
+[97] RougeTheBat.zip
+  Описание: Скин/модель: RougeTheBat (категория/путь: Sonic / RogueTheBat) | pack.mcmeta: "Bia as RougeTheBat | by Kxmoda and Resident Neco Arc"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=35
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackOld\Sonic\RogueTheBat\RougeTheBat.zip
+
+[98] SCP-1471-A.zip
+  Описание: Скин/модель: SCP-1471-A (категория/путь: SCP / SCP1471) | pack.mcmeta: "By VyP3X_art"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, throwpearl, null, fhappy, backwards_walk, bowcharge
+  Источник(и): ResourcePackOld\SCP\SCP1471\SCP-1471-A.zip
+
+[99] SifMelodie.zip
+  Описание: Скин/модель: SifMelodie (категория/путь: Brawl Stars / MelodieSifMelodie as Bia) | pack.mcmeta: "Bia as SifMelodie | by Kxmoda"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackOld\Brawl Stars\MelodieSifMelodie as Bia\SifMelodie.zip
+
+[100] snow_doll.zip
+  Описание: Скин/модель: snow doll (категория/путь: others / bia snow doll) | pack.mcmeta: "bia snow doll by Sneck4510"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\others\bia snow doll\snow_doll.zip
+
+[101] Solar Flare.zip
+  Описание: Скин/модель: Solar Flare | pack.mcmeta: "Plants vs Zombies | Solar Flare | By VyP3X_art"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackDS\New\Solar Flare.zip
+
+[102] Solar Flare_2.zip
+  Описание: Скин/модель: Solar Flare (категория/путь: plants vs zombie / Bia Solar Flare) | pack.mcmeta: "Plants vs Zombies | Solar Flare | By VyP3X_art"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackOld\plants vs zombie\Bia Solar Flare\Solar Flare.zip
+
+[103] Sparkle.zip
+  Описание: Скин/модель: Sparkle (категория/путь: Genshin Impact / Bia / Sparkle) | pack.mcmeta: "Bia as Sparkle | by Kxmoda"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackDS\New\Sparkle.zip | ResourcePackWeb\Sparkle.zip | ResourcePackOld\Genshin Impact\Bia\Sparkle\Sparkle.zip
+
+[104] Switch Dog.zip
+  Описание: Скин/модель: Switch Dog | pack.mcmeta: "Nintendo Switch Dog | By VyP3X and JeeJ0PeeP"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackDS\downloads\bia\Switch Dog.zip
+
+[105] tails_bia.zip
+  Описание: Скин/модель: tails bia (категория/путь: Sonic / tails  bia) | pack.mcmeta: "tails bia by Sneck5410"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\bia\tails_bia.zip | ResourcePackOld\Sonic\tails  bia\tails_bia.zip
+
+[106] Tailsko.zip
+  Описание: Скин/модель: Tailsko (категория/путь: Sonic) | pack.mcmeta: "Bia -> Tailsko"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\Sonic\Tailsko
+
+[107] Temmie.zip
+  Описание: Скин/модель: Temmie (категория/путь: undertale-Deltarune / Bia / Bia as Temmie) | pack.mcmeta: "Bia as Temmie from Undertale | by Resident Neco Arc"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackOld\undertale-Deltarune\Bia\Bia as Temmie\Temmie.zip
+
+[108] Tomimi.zip
+  Описание: Скин/модель: Tomimi (категория/путь: arknights / Tomimi Bia) | pack.mcmeta: "made by Dr.JiggleWiggle"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackWeb\Tomimi.zip | ResourcePackOld\arknights\Tomimi Bia\Tomimi.zip
+
+[109] ToyChica.zip
+  Описание: Скин/модель: ToyChica (категория/путь: Fazclaire's Nightclub Edition / Bia / toy Chica) | pack.mcmeta: "Toy Chica | by @s8duoX Doggy » Cowgirl"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackOld\Fazclaire's Nightclub Edition\Bia\toy Chica\ToyChica.zip
+
+[110] tsukino.zip
+  Описание: Скин/модель: tsukino | pack.mcmeta: "By VyP3X_art"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, throwpearl, null, fhappy, backwards_walk, bowcharge
+  Источник(и): ResourcePackDS\downloads\bia\tsukino.zip
+
+[111] Whimsicott.zip
+  Описание: Скин/модель: Whimsicott (категория/путь: Pokemon / Bia / Whimsicott) | pack.mcmeta: "Whimsicott by Mozo"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackOld\Pokemon\Bia\Whimsicott\Whimsicott.zip
+
+[112] ZoeyIsTooSmall.zip
+  Описание: Скин/модель: ZoeyIsTooSmall | pack.mcmeta: "ZoeyIsTooSmall | by @s8duoX Custom Doggy Animation"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackDS\downloads\bia\ZoeyIsTooSmall.zip
+
+[113] Альберта.zip
+  Описание: Скин/модель: Альберта | pack.mcmeta: "Альберта. By Tpol. Art-Василий"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\New\Альберта.zip
+
+[114] ФуСюань.zip
+  Описание: Скин/модель: ФуСюань (категория/путь: Genshin Impact / Bia / FuSuan for Bia) | pack.mcmeta: "Фу Сюань| by Sanche"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\New\ФуСюань.zip | ResourcePackDS\downloads\bia\ФуСюань (1).zip | ResourcePackOld\Genshin Impact\Bia\FuSuan for Bia\ФуСюань (1).zip
+
+[115] 诺艾尔bia__Noelle.zip
+  Описание: Скин/модель: 诺艾尔bia  Noelle | pack.mcmeta: "Noelle| by 4shyan"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: doggy, anal, cum, ride, strip, headpat, idle, walk, run, attack; примеры клипов: attack0, attack1, attack2, ride, downed, throwpearl, null, fhappy
+  Источник(и): ResourcePackWeb\诺艾尔bia__Noelle.zip

@@ -1,0 +1,17 @@
+=== АНИМАЦИИ ПЕРСОНАЖА: Manglelie ===
+Всего уникальных паков анимаций: 2
+============================================================
+
+[1] 2B_with_a_Flight_Module.zip
+  Описание: Скин/модель: 2B with a Flight Module (категория/путь: Nier automata / 2B_with_a_Flight_Module) | pack.mcmeta: "turns Galath into 2B with a Flight Module  | by Pudge Player"
+  Мульти-пак (персонажи): Galath, Manglelie
+  Файлы анимаций: assets/sexmod/animations/manglelie/manglelie.animation.json
+  Содержимое анимаций: всего клипов: 20; ключевые действия: cum, idle, walk, run, sit; примеры клипов: double_holding_slow3, double_holding_slow2, double_holding_slow1, double_holding_back, double_holding_hard1, double_holding_hard, double_holding_hard2, null
+  Источник(и): ResourcePackOld\Nier automata\2B_with_a_Flight_Module\2B_with_a_Flight_Module.zip
+
+[2] 2B_with_a_Flight_Module_Cum_Inflation.zip
+  Описание: Скин/модель: 2B with a Flight Module Cum Inflation (категория/путь: Nier automata / 2B_with_a_Flight_Module_Cum_Inflation) | pack.mcmeta: "turns Galath into 2B with a Flight Module  | by Pudge Player"
+  Мульти-пак (персонажи): Galath, Manglelie
+  Файлы анимаций: assets/sexmod/animations/manglelie/manglelie.animation.json
+  Содержимое анимаций: всего клипов: 20; ключевые действия: cum, idle, walk, run, sit; примеры клипов: double_holding_slow3, double_holding_slow2, double_holding_slow1, double_holding_back, double_holding_hard1, double_holding_hard, double_holding_hard2, null
+  Источник(и): ResourcePackOld\Nier automata\2B_with_a_Flight_Module_Cum_Inflation\2B_with_a_Flight_Module_Cum_Inflation.zip

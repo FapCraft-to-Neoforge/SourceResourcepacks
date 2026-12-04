@@ -1,0 +1,112 @@
+=== СКИНЫ ПЕРСОНАЖА: Galath ===
+Всего уникальных скинов: 15
+============================================================
+
+[1] 2b_flight_module.zip
+  Описание: Скин/модель: 2b flight module (категория/путь: Nier automata / 2b_flight_module) | pack.mcmeta: "turns Galath into 2b with a flight module  | by Pudge Player and Resident Shiba"
+  Ресурсы: текстур=1, моделей(.geo.json)=1, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: cum, strip, idle, walk, run, attack, sit; примеры клипов: idle_flying, corrupt_intro, give_coin, rape_prepare, rape_charge, bowcharge, crouchwalk, crouchidle
+  Источник(и): ResourcePackOld\Nier automata\2b_flight_module\2b_flight_module.zip
+
+[2] 2B_with_a_Flight_Module.zip
+  Описание: Скин/модель: 2B with a Flight Module (категория/путь: Nier automata / 2B_with_a_Flight_Module) | pack.mcmeta: "turns Galath into 2B with a Flight Module  | by Pudge Player"
+  Мульти-пак (персонажи): Galath, Manglelie
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 57; ключевые действия: cum, strip, hug, idle, walk, run, attack, sit, pussy; примеры клипов: idle_flying, running, corrupt_intro, give_coin, rape_prepare, rape_charge, bowcharge, crouchwalk
+  Источник(и): ResourcePackOld\Nier automata\2B_with_a_Flight_Module\2B_with_a_Flight_Module.zip
+
+[3] 2B_with_a_Flight_Module_Cum_Inflation.zip
+  Описание: Скин/модель: 2B with a Flight Module Cum Inflation (категория/путь: Nier automata / 2B_with_a_Flight_Module_Cum_Inflation) | pack.mcmeta: "turns Galath into 2B with a Flight Module  | by Pudge Player"
+  Мульти-пак (персонажи): Galath, Manglelie
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 57; ключевые действия: cum, strip, hug, idle, walk, run, attack, sit, pussy; примеры клипов: idle_flying, running, corrupt_intro, give_coin, rape_prepare, rape_charge, bowcharge, crouchwalk
+  Источник(и): ResourcePackOld\Nier automata\2B_with_a_Flight_Module_Cum_Inflation\2B_with_a_Flight_Module_Cum_Inflation.zip
+
+[4] Albedo.zip
+  Описание: Скин/модель: Albedo | pack.mcmeta: "Galath as Albedo | by SushiSenju"
+  Ресурсы: текстур=1, моделей(.geo.json)=1, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 43; ключевые действия: cum, strip, idle, walk, run, attack, sit; примеры клипов: idle_flying, corrupt_intro, give_coin, rape_prepare, rape_charge, bowcharge, crouchwalk, crouchidle
+  Источник(и): ResourcePackDS\New\Albedo.zip | ResourcePackWeb\Albedo.zip
+
+[5] blaze galaht.zip
+  Описание: Скин/модель: blaze galaht | pack.mcmeta: "Galath and Manglelie as Blazes | by Resident Neco Arc"
+  Мульти-пак (персонажи): Galath, Manglelie
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 58; ключевые действия: cum, strip, hug, idle, walk, run, attack, sit, pussy; примеры клипов: rape_cum, corrupt_intro, rape1, rape2, rape0, give_coin, rape_prepare, rape_charge
+  Источник(и): ResourcePackDS\downloads\galath\blaze galaht.zip | ResourcePackDS\downloads\jenny\blaze galaht.zip
+
+[6] Boosette.zip
+  Описание: Скин/модель: Boosette (категория/путь: super mario / Boosette) | pack.mcmeta: "Galath as Boosette | by Kxmoda"
+  Ресурсы: текстур=3, моделей(.geo.json)=3, звуков=62
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 59; ключевые действия: cum, strip, hug, idle, walk, run, attack, sit, pussy; примеры клипов: corrupt_intro, give_coin, rape_prepare, rape_charge, bowcharge, crouchwalk, crouchidle, strip
+  Источник(и): ResourcePackOld\super mario\Boosette\Boosette.zip
+
+[7] Golden_Fredina.zip
+  Описание: Скин/модель: Golden Fredina (категория/путь: Fazclaire's Nightclub Edition / Galath / Golden Fredina) | pack.mcmeta: "Golden Fredina > Galath - By JxstChloe & JeeJ0LeeL"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=63
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: cum, strip, idle, walk, run, attack, sit; примеры клипов: idle_flying, corrupt_intro, give_coin, rape_prepare, rape_charge, bowcharge, crouchwalk, crouchidle
+  Источник(и): ResourcePackOld\Fazclaire's Nightclub Edition\Galath\Golden Fredina\Golden_Fredina.zip
+
+[8] Golden_Fredina_2.zip
+  Описание: Скин/модель: Golden Fredina (категория/путь: Fazclaire's Nightclub Edition / Galath / Golden Fredina V2) | pack.mcmeta: "Golden Fredina by @A2BR"
+  Ресурсы: текстур=3, моделей(.geo.json)=3, звуков=62
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 59; ключевые действия: cum, strip, hug, idle, walk, run, attack, sit, pussy; примеры клипов: corrupt_intro, give_coin, rape_prepare, rape_charge, bowcharge, crouchwalk, crouchidle, strip
+  Источник(и): ResourcePackOld\Fazclaire's Nightclub Edition\Galath\Golden Fredina V2\Golden_Fredina
+
+[9] haloweenie (3).zip
+  Описание: Скин/модель: haloweenie (3) (категория/путь: OldOld) | pack.mcmeta: "Changes all the girls into haloween costumes | by Resident Shiba"
+  Мульти-пак (персонажи): Allie, Bee, Bia, Ellie, Galath, Jenny, Luna
+  Ресурсы: текстур=2, моделей(.geo.json)=1, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: cum, strip, idle, walk, run, attack, sit; примеры клипов: idle_flying, corrupt_intro, give_coin, rape_prepare, rape_charge, bowcharge, crouchwalk, crouchidle
+  Источник(и): ResourcePackDS\downloads\ellie\haloweenie (3).zip | ResourcePackOld\OldOld\haloweenie (3).zip
+
+[10] Malenia_-_Goddess_of_Rot.zip
+  Описание: Скин/модель: Malenia - Goddess of Rot | pack.mcmeta: "Galath Malenia Goddess of Rot By Sneck4510"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackWeb\Malenia_-_Goddess_of_Rot.zip
+
+[11] Queen Marika And Miquella The Kind.zip
+  Описание: Скин/модель: Queen Marika And Miquella The Kind (категория/путь: Elden Ring / Galath) | pack.mcmeta: "**Queen Marika and Miquella The Kind** na Galath and Manglelie By **A2Br**"
+  Мульти-пак (персонажи): Galath, Manglelie
+  Ресурсы: текстур=3, моделей(.geo.json)=3, звуков=62
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 59; ключевые действия: cum, strip, hug, idle, walk, run, attack, sit, pussy; примеры клипов: corrupt_intro, corrupt_soft, corrupt_slow, corrupt_cum, corrupt_hard, give_coin, rape_prepare, rape_charge
+  Источник(и): ResourcePackOld\Elden Ring\Galath\Queen Marika And Miquella The Kind.zip
+
+[12] Raiden_Shogun_1.1 (2).zip
+  Описание: Скин/модель: Raiden Shogun 1.1 (2) | pack.mcmeta: "Galath > Raiden Shogun - By JxstChloe"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=62
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 56; ключевые действия: cum, strip, hug, idle, walk, run, attack, sit, pussy; примеры клипов: hug_mang, double_holding_hard1, bed_slow, bed_soft, bed_fast, bed_cum, bed_back, bed_fast3
+  Источник(и): ResourcePackDS\downloads\galath\Raiden_Shogun_1.1 (2).zip
+
+[13] Raven.zip
+  Описание: Скин/модель: Raven | pack.mcmeta: "turns Galath into Raven from TT  | by Resident Shiba"
+  Ресурсы: текстур=2, моделей(.geo.json)=1, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: cum, strip, idle, walk, run, attack, sit; примеры клипов: idle_flying, corrupt_intro, give_coin, rape_prepare, rape_charge, bowcharge, crouchwalk, crouchidle
+  Источник(и): ResourcePackDS\downloads\galath\Raven.zip
+
+[14] Tiger shark v3.1.zip
+  Описание: Скин/модель: Tiger shark v3.1 | pack.mcmeta: "Model by @claptrap_id0001 on Discord. Used custom animations by jeej0peep, slightly tweaked. Blowjob bed animations pres"
+  Ресурсы: текстур=3, моделей(.geo.json)=1, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 65; ключевые действия: cum, strip, hug, idle, walk, run, attack, sit, pussy; примеры клипов: null, backwards_walk, crouchidle, crouchwalk, idle_flying, attack, summon_skeleton, summon_skeletonMirrored
+  Источник(и): ResourcePackDS\New\Tiger shark v3.1.zip
+
+[15] Vermeil_V1.zip
+  Описание: Скин/модель: Vermeil V1 | pack.mcmeta: "Galath as Vermeil"
+  Ресурсы: текстур=2, моделей(.geo.json)=1, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: cum, strip, idle, walk, run, attack, sit; примеры клипов: idle_flying, corrupt_intro, give_coin, rape_prepare, rape_charge, bowcharge, crouchwalk, crouchidle
+  Источник(и): ResourcePackDS\downloads\galath\Vermeil_V1.zip

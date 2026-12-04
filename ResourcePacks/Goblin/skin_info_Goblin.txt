@@ -1,0 +1,38 @@
+=== СКИНЫ ПЕРСОНАЖА: Goblin ===
+Всего уникальных скинов: 5
+============================================================
+
+[1] AnkhaGoblin.zip
+  Описание: Скин/модель: AnkhaGoblin (категория/путь: animal crossing / Ankha Goblin) | pack.mcmeta: "Ankha GoblinBy A2BR"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 56; ключевые действия: paizuri, bj, cum, idle, walk, run, attack, sit, breed; примеры клипов: null, shoulder_idle, pick_up_1person, pick_up_3person, running, catch_1person, catch_3person, catch_1personBj
+  Источник(и): ResourcePackDS\New\AnkhaGoblin.zip | ResourcePackOld\animal crossing\Ankha Goblin\Ankha Goblin.zip
+
+[2] Goblin Teddies.zip
+  Описание: Скин/модель: Goblin Teddies (категория/путь: Fazclaire's Nightclub Edition / Goblin / Goblin Teddies) | pack.mcmeta: "Teddy Bear Goblins! | by Resident Neco Arc"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 56; ключевые действия: paizuri, bj, cum, idle, walk, run, attack, sit, breed; примеры клипов: null, shoulder_idle, pick_up_1person, pick_up_3person, running, catch_1person, catch_3person, catch_1personBj
+  Источник(и): ResourcePackOld\Fazclaire's Nightclub Edition\Goblin\Goblin Teddies\Goblin Teddies.zip
+
+[3] HelloKitty_globlin_v1.3.zip
+  Описание: Скин/модель: HelloKitty globlin v1.3 | pack.mcmeta: "hellokitty globlin by tiffbu v1.3 texture and blink fix"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 56; ключевые действия: paizuri, bj, cum, idle, walk, run, attack, sit, breed; примеры клипов: null, shoulder_idle, pick_up_1person, pick_up_3person, running, catch_1person, catch_3person, catch_1personBj
+  Источник(и): ResourcePackWeb\HelloKitty_globlin_v1.3.zip
+
+[4] Pikachu Goblin.zip
+  Описание: Скин/модель: Pikachu Goblin (категория/путь: Pokemon / Goblin / Pikachu Goblin) | pack.mcmeta: "Pikachu Female By A2BR"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 56; ключевые действия: paizuri, bj, cum, idle, walk, run, attack, sit, breed; примеры клипов: null, shoulder_idle, pick_up_1person, pick_up_3person, running, catch_1person, catch_3person, catch_1personBj
+  Источник(и): ResourcePackOld\Pokemon\Goblin\Pikachu Goblin\Pikachu Goblin.zip
+
+[5] PuppetGoblin.zip
+  Описание: Скин/модель: PuppetGoblin (категория/путь: Fazclaire's Nightclub Edition / Goblin / PuppetGoblin) | pack.mcmeta: "Puppet Toy By A2BR"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 56; ключевые действия: paizuri, bj, cum, idle, walk, run, attack, sit, breed; примеры клипов: null, shoulder_idle, pick_up_1person, pick_up_3person, running, catch_1person, catch_3person, catch_1personBj
+  Источник(и): ResourcePackOld\Fazclaire's Nightclub Edition\Goblin\PuppetGoblin\PuppetGoblin.zip

@@ -1,0 +1,27 @@
+=== АНИМАЦИИ ПЕРСОНАЖА: Jenny ===
+Всего уникальных паков анимаций: 4
+============================================================
+
+[1] Jenny (new animations).zip
+  Описание: Скин/модель: Jenny (new animations) (категория/путь: animations / jenny / Jenny (new animations)) | pack.mcmeta: "Jenny (new animations) by Sneck4510"
+  Файлы анимаций: assets/sexmod/animations/jenny/jenny.animation.json
+  Содержимое анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackDS\Animation\Jenny (new animations).zip | ResourcePackOld\animations\jenny\Jenny (new animations)\Jenny (new animations).zip
+
+[2] Jenny_Ass_job.zip
+  Описание: Скин/модель: Jenny Ass job (категория/путь: animations / jenny / Jenny_Ass_job) | pack.mcmeta: "Jenny Ass Job  | by Nanomisc"
+  Файлы анимаций: assets/sexmod/animations/jenny/jenny.animation.json
+  Содержимое анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackOld\animations\jenny\Jenny_Ass_job\Jenny_Ass_job.zip
+
+[3] JennyMissionary.zip
+  Описание: Скин/модель: JennyMissionary (категория/путь: animations / jenny / JennyMissionary) | pack.mcmeta: "Missionary for Jenny | by Kxmoda"
+  Файлы анимаций: assets/sexmod/animations/jenny/jenny.animation.json
+  Содержимое анимаций: всего клипов: 39; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, strip, null, doggygoonbed, doggywait, doggystart
+  Источник(и): ResourcePackWeb\JennyMissionary.zip | ResourcePackOld\animations\jenny\JennyMissionary\JennyMissionary.zip
+
+[4] kiss_jenny.zip
+  Описание: Скин/модель: kiss jenny (категория/путь: animations / jenny / kiss jenny) | pack.mcmeta: "kiss jenny by sneck5410"
+  Файлы анимаций: assets/sexmod/animations/jenny/jenny.animation.json
+  Содержимое анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackOld\animations\jenny\kiss jenny\kiss_jenny.zip

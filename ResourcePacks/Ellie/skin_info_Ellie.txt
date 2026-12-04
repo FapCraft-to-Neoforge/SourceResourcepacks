@@ -1,0 +1,724 @@
+=== СКИНЫ ПЕРСОНАЖА: Ellie ===
+Всего уникальных скинов: 109
+============================================================
+
+[1] (1.2)Alice The Angel.zip
+  Описание: Скин/модель: (1.2)Alice The Angel (категория/путь: BENDY AND THE INK MACHINE / Alice The Angel) | pack.mcmeta: "Ellie as Alice Angel | by A2"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=110
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, cowgirlslow2, cowgirlstart, cowgirlcum
+  Источник(и): ResourcePackOld\BENDY AND THE INK MACHINE\Alice The Angel\(1.2)Alice The Angel.zip
+
+[2] (1.3)(Default)Brazilian_Miku_(1).zip
+  Описание: Скин/модель: (1.3)(Default)Brazilian Miku (1) | pack.mcmeta: "**Ellie**  **Brazilian Miku**"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=110
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, cowgirlfast, cowgirlslow2, cowgirlstart
+  Источник(и): ResourcePackWeb\(1.3)(Default)Brazilian_Miku_(1).zip
+
+[3] (1.5)Rework Chun li.zip
+  Описание: Скин/модель: (1.5)Rework Chun li (категория/путь: others / Chun-li(Rework)) | pack.mcmeta: "Ellie as Chun-LI Chinese Dress | by A2"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, cowgirlslow2, cowgirlstart, cowgirlcum
+  Источник(и): ResourcePackOld\others\Chun-li(Rework)\(1.5)Rework Chun li.zip | ResourcePackOld\others\Chun-li(Rework)\(1.5)Rework Chun li(1).zip
+
+[4] (1.6)Dimitrescu_Ellie.zip
+  Описание: Скин/модель: (1.6)Dimitrescu Ellie (категория/путь: resident evil / Dimitrescu - Ellie) | pack.mcmeta: "DIMITRESCU by By A2BR"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=110
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: null, crouchwalk, crouchidle, sitdownidle, cowgirlslow2, cowgirlstart, cowgirlcum, fastwalk
+  Источник(и): ResourcePackDS\downloads\ellie\(1.6)Dimitrescu_Ellie.zip | ResourcePackOld\resident evil\Dimitrescu - Ellie\(1.6)Dimitrescu_Ellie.zip
+
+[5] (Ellie)_Circus_Baby.zip
+  Описание: Скин/модель: (Ellie) Circus Baby | pack.mcmeta: "Ellie as the Circus Baby | By Acclipse!"
+  Ресурсы: текстур=3, моделей(.geo.json)=0, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\ellie\(Ellie)_Circus_Baby.zip
+
+[6] (v2)Umbreon.zip
+  Описание: Скин/модель: (v2)Umbreon | pack.mcmeta: "Ellie as umbreon | by A@2"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, cowgirlslow2, cowgirlstart, cowgirlcum
+  Источник(и): ResourcePackDS\downloads\ellie\(v2)Umbreon.zip
+
+[7] 2B_Officer.zip
+  Описание: Скин/модель: 2B Officer | pack.mcmeta: "turns Ellie into 2B in Officer outfit  | by Pudge Player"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, cowgirlslow2, cowgirlstart, cowgirlcum
+  Источник(и): ResourcePackDS\downloads\ellie\2B_Officer.zip
+
+[8] 2B_Officer_2.zip
+  Описание: Скин/модель: 2B Officer (категория/путь: Nier automata / 2B_Officer) | pack.mcmeta: "turns Ellie into 2B in Officer outfit  | by Pudge Player"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, cowgirlslow2, cowgirlstart, cowgirlcum
+  Источник(и): ResourcePackOld\Nier automata\2B_Officer\2B_Officer.zip
+
+[9] Agir.zip
+  Описание: Скин/модель: Agir | pack.mcmeta: "Agir| by Toast"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: crouchidle, crouchwalk, fastwalk, ride, throwpearl, cowgirlslow2, cowgirlcum, missionary_slow
+  Источник(и): ResourcePackDS\New\Agir.zip
+
+[10] Albedo-Jenny-Mod-Model.zip
+  Описание: Скин/модель: Albedo | pack.mcmeta: "Albedo(Rework) Ellie By A2BR"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=110
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 43; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, fastwalk, ride, throwpearl
+  Источник(и): ResourcePackDS\downloads\galath\Albedo-Jenny-Mod-Model.zip
+
+[11] android18.zip
+  Описание: Скин/модель: android18 (категория/путь: Dragon ball / Android 18 Ellie)
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\Dragon ball\Android 18 Ellie\android18.zip
+
+[12] Android18_2.zip
+  Описание: Скин/модель: Android18 (категория/путь: Dragon ball / Android18) | pack.mcmeta: "Ellie As Android 18 By A2Br"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, cowgirlslow2, cowgirlstart, cowgirlcum
+  Источник(и): ResourcePackOld\Dragon ball\Android18\Android18.zip
+
+[13] arthette model-710-1-1735613234.zip
+  Описание: Скин/модель: arthette (категория/путь: OldOld) | pack.mcmeta: "Shift_JM was here"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\ellie\arthette model-710-1-1735613234.rar | ResourcePackOld\OldOld\arthette.zip | ResourcePackOld\OldOld\arthette
+
+[14] Bremerton.zip
+  Описание: Скин/модель: Bremerton | pack.mcmeta: "Ellie as Bremerton | by @HIKS"
+  Ресурсы: текстур=1, моделей(.geo.json)=0, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\ellie\Bremerton.zip
+
+[15] Bunny Outifit Ellie and Eliot.zip
+  Описание: Скин/модель: Bunny Outifit Ellie and Eliot | pack.mcmeta: "Eliot & Ellie - By A2"
+  Мульти-пак (персонажи): Ellie, Jenny
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=110
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, cowgirlslow2, cowgirlstart, cowgirlcum
+  Источник(и): ResourcePackDS\downloads\ellie\Bunny Outifit Ellie and Eliot.zip
+
+[16] Caulifia.zip
+  Описание: Скин/модель: Caulifia (категория/путь: Dragon ball / Caulifia) | pack.mcmeta: "Caulifla for Ellie - by JxstChloe"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=100
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 54; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: cowgirlstart, cowgirlslow2, cowgirlfast, cowgirlcum, strip, null, crouchwalk, crouchidle
+  Источник(и): ResourcePackOld\Dragon ball\Caulifia\Caulifia.zip
+
+[17] Ceasar_King.zip
+  Описание: Скин/модель: Ceasar King (категория/путь: zenless zone zero / Caeser King-3 ellie) | pack.mcmeta: "Ellie to Caesar King | by Fre@k"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, cowgirlslow2, cowgirlstart, cowgirlcum
+  Источник(и): ResourcePackWeb\Ceasar_King.zip | ResourcePackOld\zenless zone zero\Caeser King-3 ellie\King-3.zip | ResourcePackOld\OldOld\Ceasar King.zip
+
+[18] Charizard.zip
+  Описание: Скин/модель: Charizard (категория/путь: Pokemon / Ellie / Charizard) | pack.mcmeta: "Charizard(Ellie) rom Pokemon A2"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, cowgirlslow2, cowgirlstart, cowgirlcum
+  Источник(и): ResourcePackOld\Pokemon\Ellie\Charizard\Charizard.zip
+
+[19] Charizard_ellie.zip
+  Описание: Скин/модель: Charizard ellie | pack.mcmeta: "Charizard(Ellie) rom Pokemon A2"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, cowgirlslow2, cowgirlstart, cowgirlcum
+  Источник(и): ResourcePackDS\downloads\ellie\Charizard_ellie.zip
+
+[20] Circus_Baby.zip
+  Описание: Скин/модель: Circus Baby (категория/путь: Fazclaire's Nightclub Edition / Ellie / Circus Baby) | pack.mcmeta: "Ellie > Circus Baby - By JxstChloe"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, cowgirlslow2, cowgirlstart, cowgirlcum
+  Источник(и): ResourcePackOld\Fazclaire's Nightclub Edition\Ellie\Circus Baby\Circus_Baby.zip
+
+[21] Classic_Ellie.zip
+  Описание: Скин/модель: Classic Ellie | pack.mcmeta: "Discord:_mikolop_"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, cowgirlslow2, cowgirlstart, cowgirlcum
+  Источник(и): ResourcePackDS\downloads\ellie\Classic_Ellie.zip
+
+[22] Cow Girl for Ellie.zip
+  Описание: Скин/модель: Cow Girl | pack.mcmeta: "Ellie Cow Girl Commission | By VyP3X"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=110
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, crouchwalk, crouchidle, sitdownidle, fastwalk, ride, null, throwpearl
+  Источник(и): ResourcePackDS\New\Cow Girl for Ellie.zip
+
+[23] Cynthia.zip
+  Описание: Скин/модель: Cynthia (категория/путь: Pokemon / Ellie / Cynthia) | pack.mcmeta: "Ellie as Cynthia | by Kxmoda"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=110
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, cowgirlslow2, cowgirlstart, cowgirlcum
+  Источник(и): ResourcePackDS\New\Cynthia.zip | ResourcePackOld\Pokemon\Ellie\Cynthia\Cynthia.zip
+
+[24] Darkness_Jenny.zip
+  Описание: Скин/модель: Darkness Jenny | pack.mcmeta: "Darkness| by 4shyan Link:patreon.com/4shy"
+  Ресурсы: текстур=18, моделей(.geo.json)=14, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, cowgirlslow2, cowgirlstart, cowgirlcum
+  Источник(и): ResourcePackWeb\Darkness_Jenny.zip
+
+[25] dimetrescu.zip
+  Описание: Скин/модель: dimetrescu | pack.mcmeta: "Ellie as Lady Dimitrescu | by Resident Shiba"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\jenny\dimetrescu.zip
+
+[26] dimetrescu_2.zip
+  Описание: Скин/модель: dimetrescu (категория/путь: resident evil / Ellis as Lady Dimitrescu) | pack.mcmeta: "Ellie as Lady Dimitrescu | by Resident Neco-Arc"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\resident evil\Ellis as Lady Dimitrescu\dimetrescu.zip
+
+[27] dou.zip
+  Описание: Скин/модель: dou | pack.mcmeta: "﻿{   "pack": {     "pack_format": 3,     "description": "Dou as Ellie | made by Alex"   } }"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\ellie\dou.zip
+
+[28] Dr Voir.zip
+  Описание: Скин/модель: Dr Voir (категория/путь: Pokemon / Ellie / Ellie as DrVoir) | pack.mcmeta: "Ellie as Dr Voir | by Resident Neco Arc"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\Pokemon\Ellie\Ellie as DrVoir\Dr Voir.zip
+
+[29] ellie 6.zip
+  Описание: Скин/модель: ellie 6 (категория/путь: OldOld) | pack.mcmeta: "Shift_JM was here"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\OldOld\ellie 6.zip
+
+[30] Ellie Bunny girl.zip
+  Описание: Скин/модель: Ellie Bunny girl | pack.mcmeta: "тестовая модель| by а кто создал я вам не скажу ЕЩКЕРЕ УУУ УУУУУУУУУУ FR"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, cowgirlslow2, cowgirlstart, cowgirlcum
+  Источник(и): ResourcePackDS\New\Ellie Bunny girl.zip
+
+[31] Ellie CUMINFLATION.zip
+  Описание: Скин/модель: Ellie CUMINFLATION (категория/путь: animations / Ellie / Ellie CUMINFLATION) | pack.mcmeta: "Ellie cum inflation on all animations (base model) by sneck4510"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, cowgirlslow2, cowgirlstart, cowgirlcum
+  Источник(и): ResourcePackDS\Animation\Ellie CUMINFLATION.zip | ResourcePackWeb\Ellie_Cuminflation.zip | ResourcePackOld\animations\Ellie\Ellie CUMINFLATION\Ellie CUMINFLATION.zip
+
+[32] ellie no 3-706-1-1735548171.zip
+  Описание: Скин/модель: ellie no 3 | pack.mcmeta: "Shift_JM was here"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\ellie\ellie no 3-706-1-1735548171.rar
+
+[33] Ellie odisey.zip
+  Описание: Скин/модель: Ellie odisey | pack.mcmeta: "by Churchhella"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, cowgirlslow2, cowgirlstart, cowgirlcum
+  Источник(и): ResourcePackDS\downloads\ellie\Ellie odisey.zip | ResourcePackDS\New\Ellie odisey.zip | ResourcePackWeb\Ellie_odisey.zip
+
+[34] ellie pharaoh model-705-1-1735547874.zip
+  Описание: Скин/модель: ellie pharaoh | pack.mcmeta: "Shit_JM"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\ellie\ellie pharaoh model-705-1-1735547874.rar | ResourcePackDS\downloads\galath\ellie pharaoh model-705-1-1735547874.rar
+
+[35] Ellie_circus_baby.zip
+  Описание: Скин/модель: Ellie circus baby | pack.mcmeta: "Ellie circus baby by sneck5410"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\ellie\Ellie_circus_baby.zip
+
+[36] Ellie_Horse_Sex.zip
+  Описание: Скин/модель: Ellie Horse Sex (категория/путь: animations / Ellie / Ellie Horse Sex) | pack.mcmeta: "Shift_JM was here"
+  Ресурсы: текстур=1, моделей(.geo.json)=1, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, cowgirlslow2, cowgirlstart, cowgirlcum
+  Источник(и): ResourcePackDS\New\Ellie_Horse_Sex.zip | ResourcePackOld\animations\Ellie\Ellie Horse Sex\Ellie_Horse_Sex.zip
+
+[37] Ellie_Odyssey_Cow_Girl.zip
+  Описание: Скин/модель: Ellie Odyssey Cow Girl | pack.mcmeta: "Ellie Odyssey Cow Girl| By Fredyc69X"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=110
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, crouchwalk, crouchidle, sitdownidle, fastwalk, ride, null, throwpearl
+  Источник(и): ResourcePackWeb\Ellie_Odyssey_Cow_Girl.zip
+
+[38] ellie凝光.zip
+  Описание: Скин/модель: ellie凝光 (категория/путь: Genshin Impact / Ellie / Ningguang) | pack.mcmeta: "请联系qq742983355"
+  Ресурсы: текстур=1, моделей(.geo.json)=1, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\Genshin Impact\Ellie\Ningguang\ellie凝光.zip
+
+[39] Fexa.zip
+  Описание: Скин/модель: Fexa (категория/путь: Fazclaire's Nightclub Edition / Ellie / Fexa) | pack.mcmeta: "Fexa by @A2BR"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=110
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, cowgirlslow2, cowgirlstart, fastwalk
+  Источник(и): ResourcePackOld\Fazclaire's Nightclub Edition\Ellie\Fexa\Fexa
+
+[40] fullrize.zip
+  Описание: Скин/модель: fullrize | pack.mcmeta: "Rize Kamishiro  Missionary + FaceDuck + Sounds| fucktilov1337"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=100
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 44; ключевые действия: blowjob, cowgirl, missionary, cum, ride, strip, hug, idle, walk, run; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, fastwalk, ride, throwpearl
+  Источник(и): ResourcePackWeb\fullrize.zip
+
+[41] GardCasualShiny.zip
+  Описание: Скин/модель: GardCasualShiny (категория/путь: Pokemon / Ellie / GardCasualShiny) | pack.mcmeta: "Ellie as GardevoirShiny | by Resident Shiba(MODEL ORIGINAL) And A2(TEXTURE AND NEW CLOTHES)"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\Pokemon\Ellie\GardCasualShiny\GardCasualShiny.zip
+
+[42] gardevoir.zip
+  Описание: Скин/модель: gardevoir (категория/путь: Pokemon / Ellie / gardevoir) | pack.mcmeta: "Ellie as Gardevoir | by Resident Shiba"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\Pokemon\Ellie\gardevoir\gardevoir.zip
+
+[43] God-Android-18-Jenny-Mod-Model.zip
+  Описание: Скин/модель: God-Android-18 | pack.mcmeta: "Ellie As Android 18 By A2Br"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, cowgirlslow2, cowgirlstart, cowgirlcum
+  Источник(и): ResourcePackDS\downloads\jenny\God-Android-18-Jenny-Mod-Model.zip
+
+[44] haloweenie (3).zip
+  Описание: Скин/модель: haloweenie (3) (категория/путь: OldOld) | pack.mcmeta: "Changes all the girls into haloween costumes | by Resident Shiba"
+  Мульти-пак (персонажи): Allie, Bee, Bia, Ellie, Galath, Jenny, Luna
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\ellie\haloweenie (3).zip | ResourcePackOld\OldOld\haloweenie (3).zip
+
+[45] Haydee_Full_Robot_V1.1.zip
+  Описание: Скин/модель: Haydee Full Robot V1.1 (категория/путь: others / Haydee_Full_Robot) | pack.mcmeta: "Ellie as §hHaydee | by AzulEHZ"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\others\Haydee_Full_Robot\Haydee_Full_Robot_V1.1.zip
+
+[46] hornet_hollowknight.zip
+  Описание: Скин/модель: hornet hollowknight (категория/путь: hollowknight / ellie hornet hollow knight) | pack.mcmeta: "Bia as Hornet | by scy200"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\hollowknight\ellie hornet hollow knight\hornet_hollowknight.zip
+
+[47] HornetRewer.zip
+  Описание: Скин/модель: HornetRewer | pack.mcmeta: "Hornet | by Rewer"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\New\HornetRewer.zip
+
+[48] Horror Pyramid.zip
+  Описание: Скин/модель: Horror Pyramid (категория/путь: others / Horror Pyramid) | pack.mcmeta: "pyramid head| by 4shyan"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\others\Horror Pyramid\Horror Pyramid.zip
+
+[49] HuinaOtToasta.zip
+  Описание: Скин/модель: HuinaOtToasta | pack.mcmeta: "Zdrada by Toast"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, cowgirlslow2, cowgirlcum, fastwalk
+  Источник(и): ResourcePackDS\New\HuinaOtToasta.zip | ResourcePackWeb\HuinaOtToasta.zip
+
+[50] IceQueen.zip
+  Описание: Скин/модель: IceQueen (категория/путь: OldOld) | pack.mcmeta: "Ellie as IceQueen | by Kxmoda"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=110
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, cowgirlslow2, cowgirlstart, cowgirlcum
+  Источник(и): ResourcePackDS\downloads\ellie\IceQueen.zip | ResourcePackOld\OldOld\IceQueen.zip
+
+[51] Ink Monster.zip
+  Описание: Скин/модель: Ink Monster (категория/путь: BENDY AND THE INK MACHINE / Ink Monster) | pack.mcmeta: "Ellie as Ink Monster | by Kxmoda"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=110
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, cowgirlslow2, cowgirlstart, cowgirlcum
+  Источник(и): ResourcePackDS\downloads\ellie\Ink Monster.zip | ResourcePackOld\BENDY AND THE INK MACHINE\Ink Monster\Ink Monster.zip
+
+[52] Judjment-Ellie.zip
+  Описание: Скин/модель: Judjment-Ellie | pack.mcmeta: "Judjment By Azu"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, cowgirlslow2, cowgirlstart, cowgirlcum
+  Источник(и): ResourcePackDS\New\Judjment-Ellie.zip
+
+[53] Kaguya.zip
+  Описание: Скин/модель: Kaguya | pack.mcmeta: "&9Kaguya &8for &4Ellie &7- &8Made by &9JxstChloe"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 44; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: missionary_slow, missionary_cum, missionary_fast, strip, null, crouchwalk, crouchidle, fastwalk
+  Источник(и): ResourcePackDS\downloads\ellie\Kaguya.zip
+
+[54] Karin_for_ellie.zip
+  Описание: Скин/модель: Karin (категория/путь: others / Karin model for Ellie) | pack.mcmeta: "▪ Kakudate Karin   ▪ By PAN_MACIEJ"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, cowgirlslow2, cowgirlstart, cowgirlcum
+  Источник(и): ResourcePackOld\others\Karin model for Ellie\Karin_for_ellie
+
+[55] lapis.zip
+  Описание: Скин/модель: lapis | pack.mcmeta: "Shift_JM was here"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\ellie\lapis.zip
+
+[56] Less clothes means less.zip
+  Описание: Скин/модель: Less clothes means less | pack.mcmeta: "by Churchhella"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\ellie\Less clothes means less.zip
+
+[57] Lisa_Ellie_Toast.zip
+  Описание: Скин/модель: Lisa Ellie Toast | pack.mcmeta: "Lisa| by Toast"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: missionary_start, missionary_fast, missionary_slow, missionary_cum, strip, null, crouchwalk, crouchidle
+  Источник(и): ResourcePackDS\New\Lisa_Ellie_Toast.zip
+
+[58] Lisa_Ellie_Toast_ANIM.zip
+  Описание: Скин/модель: Lisa Ellie Toast ANIM (категория/путь: Genshin Impact / Ellie / Lisa) | pack.mcmeta: "Lisa| by Toast"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: missionary_slow, missionary_start, missionary_fast, missionary_cum, strip, null, crouchwalk, crouchidle
+  Источник(и): ResourcePackDS\New\Lisa_Ellie_Toast_ANIM.zip | ResourcePackWeb\Lisa_Ellie_Toast_ANIM.zip | ResourcePackOld\Genshin Impact\Ellie\Lisa\Lisa_Ellie_Toast_ANIM.zip
+
+[59] Lovander_ellie_1.zip
+  Описание: Скин/модель: Lovander ellie 1 (категория/путь: Palworld / Lovander ellie) | pack.mcmeta: "Lovander ellie by sneck5410"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\Palworld\Lovander ellie\Lovander_ellie_1.zip
+
+[60] Makima Ellie.zip
+  Описание: Скин/модель: Makima Ellie | pack.mcmeta: "abcdMakima Ellie by @y0vrux. Enjoy!abcd"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\ellie\Makima Ellie.zip
+
+[61] Makima_Ellie_Toast (1).zip
+  Описание: Скин/модель: Makima Ellie Toast (1) | pack.mcmeta: "Makima| by Toast"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, cowgirlslow2, cowgirlstart, cowgirlcum
+  Источник(и): ResourcePackDS\downloads\ellie\Makima_Ellie_Toast (1).zip
+
+[62] Malenia For Ellie.zip
+  Описание: Скин/модель: Malenia (категория/путь: Elden Ring / Malenia For Ellie) | pack.mcmeta: "Made by Core, Discord: coreaok"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\ellie\Malenia For Ellie.zip | ResourcePackOld\Elden Ring\Malenia For Ellie\Malenia For Ellie.zip
+
+[63] Marie.zip
+  Описание: Скин/модель: Marie | pack.mcmeta: "Ellie as Marie"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\jenny\Marie.zip
+
+[64] Marie_Prowell.zip
+  Описание: Скин/модель: Marie Prowell | pack.mcmeta: "Ellie » Marie Prowell (SlipperyT) | by @soorata"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=17
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, throwpearl, null, crouchwalk, crouchidle, cowgirlstart, cowgirlslow2, cowgirlfast
+  Источник(и): ResourcePackWeb\Marie_Prowell.zip
+
+[65] max welsh model-718-1-1735777539.zip
+  Описание: Скин/модель: max welsh
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\ellie\max welsh model-718-1-1735777539.rar
+
+[66] MissC.zip
+  Описание: Скин/модель: MissC (категория/путь: others / MissC) | pack.mcmeta: "Made by Core, Discord: coreaok"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\New\MissC.zip | ResourcePackOld\others\MissC\MissC.zip
+
+[67] nier_automata_2.zip
+  Описание: Скин/модель: nier automata 2 (категория/путь: Nier automata / nier_automata_2) | pack.mcmeta: "2B 2P and 9s from Nier Automata | by Resident Shiba and Киборг"
+  Мульти-пак (персонажи): Allie, Bia, Ellie, Jenny
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackWeb\nier_automata_2.zip | ResourcePackOld\Nier automata\nier_automata_2\nier_automata_2.zip
+
+[68] Nikusa_Ellie.zip
+  Описание: Скин/модель: Nikusa Ellie (категория/путь: OldOld) | pack.mcmeta: "Nikusa Ellie Sneck4510"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\OldOld\Nikusa_Ellie.zip | ResourcePackOld\others\Nikusa_Ellie\Nikusa_Ellie.zip
+
+[69] Office_Lady_Ellie_Free.zip
+  Описание: Скин/модель: Office Lady Ellie Free | pack.mcmeta: "[{'text': 'Office Lady', 'color': 'gray', 'bold': True}, {'text': ': By ', 'color': 'white'}, {'text': 'ZUCKER', 'color'"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 43; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, cowgirlslow, cowgirlslow2, cowgirlstart
+  Источник(и): ResourcePackDS\New\Office_Lady_Ellie_Free.zip | ResourcePackWeb\Office_Lady_Ellie_Free.zip
+
+[70] oketra.zip
+  Описание: Скин/модель: oketra | pack.mcmeta: "text| by Toast"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\New\oketra.zip
+
+[71] Pheromosa-ellie.zip
+  Описание: Скин/модель: Pheromosa-ellie (категория/путь: Pokemon / Ellie / Pheromosa) | pack.mcmeta: "Ellie Template"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=110
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, cowgirlslow2, cowgirlstart, cowgirlcum
+  Источник(и): ResourcePackOld\Pokemon\Ellie\Pheromosa\Pheromosa-ellie.zip
+
+[72] Robin_One_Piece.zip
+  Описание: Скин/модель: Robin One Piece | pack.mcmeta: "Bia as Bridget"
+  Ресурсы: текстур=3, моделей(.geo.json)=0, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, cowgirlslow2, cowgirlstart, cowgirlcum
+  Источник(и): ResourcePackDS\downloads\ellie\Robin_One_Piece.zip
+
+[73] robot girl.zip
+  Описание: Скин/модель: robot girl | pack.mcmeta: "﻿{   "pack": {     "pack_format": 3,     "description": "robotgirl as ellie | made by Alex"   } }"
+  Ресурсы: текстур=3, моделей(.geo.json)=3, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\New\robot girl.zip
+
+[74] rouge-ellie.zip
+  Описание: Скин/модель: rouge-ellie (категория/путь: Sonic / Ellie as Rouge the Bat) | pack.mcmeta: "Ellie as Rouge from Sonic  | by Resident Neco-Arc"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, cowgirlslow2, cowgirlstart, cowgirlcum
+  Источник(и): ResourcePackOld\Sonic\Ellie as Rouge the Bat\rouge-ellie.zip
+
+[75] rouge-ellie_2.zip
+  Описание: Скин/модель: rouge-ellie (категория/путь: Sonic / rouge-ellie) | pack.mcmeta: "Ellie as Rouge from Sonic  | by Resident Shiba"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, cowgirlslow2, cowgirlstart, cowgirlcum
+  Источник(и): ResourcePackOld\Sonic\rouge-ellie\rouge-ellie.zip
+
+[76] Rumi.zip
+  Описание: Скин/модель: Rumi | pack.mcmeta: "Rumi| by Toast"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, cowgirlslow2, cowgirlstart, cowgirlcum
+  Источник(и): ResourcePackDS\New\Rumi.zip
+
+[77] Sakuya.zip
+  Описание: Скин/модель: Sakuya | pack.mcmeta: "Sakuya| by Toast"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, cowgirlslow2, cowgirlstart, cowgirlcum
+  Источник(и): ResourcePackDS\downloads\ellie\Sakuya.zip | ResourcePackDS\New\Sakuya.zip
+
+[78] shygal ver 2.zip
+  Описание: Скин/модель: shygal ver 2 (категория/путь: super mario / Ellie Shygal) | pack.mcmeta: "Ellie as a Shy Gal remake | by Resident Neco Arc"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, cowgirlslow2, cowgirlstart, cowgirlcum
+  Источник(и): ResourcePackOld\super mario\Ellie Shygal\shygal ver 2.zip
+
+[79] shygal.zip
+  Описание: Скин/модель: shygal (категория/путь: OldOld) | pack.mcmeta: "ShyGal from Super Mario | by Resident Shiba"
+  Ресурсы: текстур=1, моделей(.geo.json)=3, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\OldOld\shygal.zip
+
+[80] Sjan_Jun.zip
+  Описание: Скин/модель: Sjan Jun | pack.mcmeta: "Sjan_Jun | by Toast"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: carry_intro, carry_slow1, carry_slow2, carry_slow3, carry_slow4, carry_fast, carry_cum, strip
+  Источник(и): ResourcePackDS\New\Sjan_Jun.zip
+
+[81] Sjan_JunStock.zip
+  Описание: Скин/модель: Sjan JunStock | pack.mcmeta: "Sjan_Jun | by Toast"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 41; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, cowgirlstart, cowgirlcum, fastwalk
+  Источник(и): ResourcePackDS\New\Sjan_JunStock.zip
+
+[82] Slendergirl.zip
+  Описание: Скин/модель: Slendergirl (категория/путь: others / Slendergirl Ellie) | pack.mcmeta: "Slendergirl| by LVOV"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\others\Slendergirl Ellie\Slendergirl.zip
+
+[83] Specter 2.0.zip
+  Описание: Скин/модель: Specter 2.0 (категория/путь: arknights / Ellie / Specter 2.0) | pack.mcmeta: "made by Dr.JiggleWiggle"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, cowgirlslow2, cowgirlstart, cowgirlcum
+  Источник(и): ResourcePackDS\New\Specter 2.0.zip | ResourcePackWeb\Specter_2.0.zip | ResourcePackOld\arknights\Ellie\Specter 2.0\Specter 2.0.zip
+
+[84] Specter.zip
+  Описание: Скин/модель: Specter (категория/путь: arknights / Ellie / Specter) | pack.mcmeta: "made by Dr.JiggleWiggle"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, cowgirlslow2, cowgirlstart, cowgirlcum
+  Источник(и): ResourcePackOld\arknights\Ellie\Specter\Specter.zip
+
+[85] Stocking.zip
+  Описание: Скин/модель: Stocking | pack.mcmeta: "﻿{   "pack": {     "pack_format": 3,     "description": "Stocking as Ellie | made by Alex"   } }"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\ellie\Stocking.zip
+
+[86] Thin Ellie all dressed up.zip
+  Описание: Скин/модель: Thin Ellie all dressed up | pack.mcmeta: "Thin Ellie Фоксирой колдовал и своровал анимку у Тоаста"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: missionary_slow, missionary_start, missionary_fast, missionary_cum, strip, null, crouchwalk, crouchidle
+  Источник(и): ResourcePackDS\New\Thin Ellie all dressed up.zip
+
+[87] Thin Ellie unclothed.zip
+  Описание: Скин/модель: Thin Ellie unclothed | pack.mcmeta: "Thin Ellie Фоксирой колдовал и своровал анимку у Тоаста"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: missionary_slow, missionary_start, missionary_fast, missionary_cum, strip, null, crouchwalk, crouchidle
+  Источник(и): ResourcePackDS\New\Thin Ellie unclothed.zip
+
+[88] Thin Ellie unclothed_2.zip
+  Описание: Скин/модель: Thin Ellie unclothed (категория/путь: animations / Ellie / Thin Ellie) | pack.mcmeta: "Thin Ellie Animator Toast, created by Foxi"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: missionary_slow, missionary_start, missionary_fast, missionary_cum, strip, null, crouchwalk, crouchidle
+  Источник(и): ResourcePackOld\animations\Ellie\Thin Ellie\Thin Ellie unclothed.zip
+
+[89] Thin. Ellie.zip
+  Описание: Скин/модель: Thin. Ellie | pack.mcmeta: "Thin Ellie Фоксирой колдовал и своровал анимку у Тоаста"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: missionary_slow, missionary_start, missionary_fast, missionary_cum, strip, null, crouchwalk, crouchidle
+  Источник(и): ResourcePackDS\New\Thin. Ellie.zip
+
+[90] Thin. Ellie_2.zip
+  Описание: Скин/модель: Thin. Ellie (категория/путь: animations / Ellie / Thin Ellie) | pack.mcmeta: "Thin Ellie Animator Toast, created by Foxi"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: missionary_slow, missionary_start, missionary_fast, missionary_cum, strip, null, crouchwalk, crouchidle
+  Источник(и): ResourcePackOld\animations\Ellie\Thin Ellie\Thin. Ellie.zip
+
+[91] Tips.zip
+  Описание: Скин/модель: Tips | pack.mcmeta: "Ellie as Tips from Pizza Thot | by Resident Shiba"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\jenny\Tips.zip
+
+[92] Toriel-ellie.zip
+  Описание: Скин/модель: Toriel-ellie (категория/путь: undertale-Deltarune / Ellie / Toriel-ellie) | pack.mcmeta: "Ellie Template"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=110
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, cowgirlslow2, cowgirlstart, cowgirlcum
+  Источник(и): ResourcePackOld\undertale-Deltarune\Ellie\Toriel-ellie\Toriel-ellie
+
+[93] Toriel_Delux.zip
+  Описание: Скин/модель: Toriel Delux (категория/путь: undertale-Deltarune / Ellie / Toriel) | pack.mcmeta: "TorielDelux > Ellie - By A2"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, cowgirlslow2, cowgirlstart, cowgirlcum
+  Источник(и): ResourcePackOld\undertale-Deltarune\Ellie\Toriel\Toriel_Delux.zip
+
+[94] TorielClassic.zip
+  Описание: Скин/модель: TorielClassic (категория/путь: undertale-Deltarune / Ellie / Toriel) | pack.mcmeta: "TorielClassic > Ellie - By A2"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, cowgirlslow2, cowgirlstart, cowgirlcum
+  Источник(и): ResourcePackOld\undertale-Deltarune\Ellie\Toriel\TorielClassic.zip
+
+[95] Toriellie.zip
+  Описание: Скин/модель: Toriellie (категория/путь: undertale-Deltarune / Ellie / Toriellie) | pack.mcmeta: "pomni| by 4shyan Q群868437201"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\undertale-Deltarune\Ellie\Toriellie\Toriellie.zip
+
+[96] Tsunade_fix Ellie.zip
+  Описание: Скин/модель: Tsunade fix Ellie (категория/путь: Naruto / Tsunade_fix Ellie) | pack.mcmeta: "Tsunade > Ellie - By A2"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, cowgirlslow2, cowgirlstart, cowgirlcum
+  Источник(и): ResourcePackOld\Naruto\Tsunade_fix Ellie\Tsunade_fix Ellie.zip
+
+[97] TsunadeDelux.zip
+  Описание: Скин/модель: TsunadeDelux (категория/путь: Naruto / TsunadeDelux) | pack.mcmeta: "TsunadeDelux > Ellie - By A2"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, cowgirlslow2, cowgirlstart, cowgirlcum
+  Источник(и): ResourcePackDS\downloads\ellie\TsunadeDelux.zip | ResourcePackOld\Naruto\TsunadeDelux\TsunadeDelux.zip
+
+[98] TyotyaStepanida.zip
+  Описание: Скин/модель: TyotyaStepanida | pack.mcmeta: "TyotyaStepanida| by LVOV"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\New\TyotyaStepanida.zip
+
+[99] umbreon.zip
+  Описание: Скин/модель: umbreon (категория/путь: Pokemon / Ellie / umbreon) | pack.mcmeta: "Ellie Umbreon"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\Pokemon\Ellie\umbreon\umbreon
+
+[100] Uzuna Shika 2025.zip
+  Описание: Скин/модель: Uzuna Shika 2025 (категория/путь: OldOld) | pack.mcmeta: "Ellie as &5Uzuna Shika"
+  Ресурсы: текстур=4, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, cowgirlslow2, cowgirlstart, cowgirlcum
+  Источник(и): ResourcePackDS\downloads\ellie\Uzuna Shika 2025.zip | ResourcePackOld\OldOld\Uzuna Shika 2025.zip
+
+[101] ViviOnePiece.zip
+  Описание: Скин/модель: ViviOnePiece | pack.mcmeta: "{     "pack": {         "pack_format": 3,         "description": "ViviOnePiece > Ellie - By kaarazon "     }"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, cowgirlslow2, cowgirlstart, cowgirlcum
+  Источник(и): ResourcePackDS\New\ViviOnePiece.zip
+
+[102] Warden.zip
+  Описание: Скин/модель: Warden | pack.mcmeta: "Warden Ellie"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\New\Warden.zip | ResourcePackDS\downloads\jenny\Warden-Jenny-Mod-Model.zip
+
+[103] yamato.zip
+  Описание: Скин/модель: yamato | pack.mcmeta: "Ellie as Yamato from One Piece | by ToniGVN"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\jenny\yamato.zip
+
+[104] Yayoi_Kusakabe_V.1.5.zip
+  Описание: Скин/модель: Yayoi Kusakabe V.1.5 (категория/путь: OldOld) | pack.mcmeta: "I'm trying I guess"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 43; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, cowgirlslow, cowgirlslow2, cowgirlstart
+  Источник(и): ResourcePackDS\downloads\ellie\Yayoi_Kusakabe_V.1.5.zip | ResourcePackOld\OldOld\Yayoi_Kusakabe_V.1.5.zip
+
+[105] ylissy zombie model-729-1-1736151436.zip
+  Описание: Скин/модель: ylissy zombie (категория/путь: resident evil / ylissy zombie model for ellie) | pack.mcmeta: "made by shift_jm"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\ellie\ylissy zombie model-729-1-1736151436.rar | ResourcePackOld\resident evil\ylissy zombie model for ellie\ylissy zombie model-729-1-1736151436.rar
+
+[106] YoruichiFIX2.zip
+  Описание: Скин/модель: YoruichiFIX2 | pack.mcmeta: "Yoruichi > Ellie - By A2"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 42; ключевые действия: cowgirl, missionary, cum, ride, strip, hug, idle, walk, run, attack; примеры клипов: strip, null, crouchwalk, crouchidle, sitdownidle, cowgirlslow2, cowgirlstart, cowgirlcum
+  Источник(и): ResourcePackDS\downloads\ellie\YoruichiFIX2.zip
+
+[107] Yuri_Ellie.zip
+  Описание: Скин/модель: Yuri Ellie (категория/путь: Doki Doki Literature Club! / Yuri_Ellie) | pack.mcmeta: "Gaming Server Pack"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\Doki Doki Literature Club!\Yuri_Ellie\Yuri_Ellie.zip
+
+[108] Yuri_Ellie_fixed.zip
+  Описание: Скин/модель: Yuri Ellie fixed (категория/путь: Doki Doki Literature Club! / Yuri_Ellie) | pack.mcmeta: "Made By Playstation Enjoyer"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\Doki Doki Literature Club!\Yuri_Ellie\Yuri_Ellie_fixed.zip
+
+[109] 弗莱妮-xXEDenXx.zip
+  Описание: Скин/модель: 弗莱妮-xXEDenXx | pack.mcmeta: "弗莱妮| by 哔哩哔哩xXEDenXx代售作品 倒卖 改文案者死妈死全家 出门被野狗轮奸致死"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackWeb\弗莱妮-xXEDenXx.zip

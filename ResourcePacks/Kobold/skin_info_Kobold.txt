@@ -1,0 +1,24 @@
+=== СКИНЫ ПЕРСОНАЖА: Kobold ===
+Всего уникальных скинов: 3
+============================================================
+
+[1] DeathClawKobold.zip
+  Описание: Скин/модель: DeathClawKobold (категория/путь: Fallout / DeathClaw on Kobold) | pack.mcmeta: "Kobold is DeathClaw , A2"
+  Ресурсы: текстур=5, моделей(.geo.json)=4, звуков=72
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 43; ключевые действия: blowjob, anal, cum, idle, walk, run, attack, sit, sleep, mating; примеры клипов: null, slow, medium, fast, veryfast, hatch, null, crouch_walk
+  Источник(и): ResourcePackOld\Fallout\DeathClaw on Kobold\DeathClawKobold.zip
+
+[2] Kobold dragon transform.zip
+  Описание: Скин/модель: Kobold dragon transform (категория/путь: animations / Kobold / Kobold dragon transform) | pack.mcmeta: "KOBOLD TO DRAGON ANIMATION CHANGE | by  @pingwin_grisha (anal+mating)"
+  Ресурсы: текстур=5, моделей(.geo.json)=4, звуков=15
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 44; ключевые действия: blowjob, anal, cum, idle, walk, run, attack, sit, sleep, mating; примеры клипов: null, slow, medium, fast, veryfast, hatch, null, crouch_walk
+  Источник(и): ResourcePackOld\animations\Kobold\Kobold dragon transform\Kobold dragon transform.zip
+
+[3] KOBOLD+ (1).zip
+  Описание: Скин/модель: KOBOLD+ (1) (категория/путь: animations / Kobold / Kobold+) | pack.mcmeta: "KOBOLD+ | by  @pingwin_grisha (anal+oral) and @soorata (mating)"
+  Ресурсы: текстур=0, моделей(.geo.json)=4, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 36; ключевые действия: blowjob, anal, cum, idle, walk, run, attack, sit, sleep, mating; примеры клипов: null, crouch_walk, crouch_idle, idle_armed, attack0, attack, paymentBackpack, fall_tree
+  Источник(и): ResourcePackOld\animations\Kobold\Kobold+\KOBOLD+ (1).zip

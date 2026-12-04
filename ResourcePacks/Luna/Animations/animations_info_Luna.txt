@@ -1,0 +1,9 @@
+=== АНИМАЦИИ ПЕРСОНАЖА: Luna ===
+Всего уникальных паков анимаций: 1
+============================================================
+
+[1] LunaMissionary.zip
+  Описание: Скин/модель: LunaMissionary | pack.mcmeta: "Missionary for Luna | by Kxmoda"
+  Файлы анимаций: assets/sexmod/animations/cat/cat.animation.json
+  Содержимое анимаций: всего клипов: 34; ключевые действия: cum, idle, walk, run, attack, sit; примеры клипов: null, head_pat, fly2, downed, start_fishing, idle_fishing, throw_away, eat_fishing
+  Источник(и): ResourcePackDS\Animation\LunaMissionary.zip

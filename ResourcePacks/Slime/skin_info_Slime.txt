@@ -1,0 +1,68 @@
+=== СКИНЫ ПЕРСОНАЖА: Slime ===
+Всего уникальных скинов: 10
+============================================================
+
+[1] lola reindeer model-703-1-1735547295.zip
+  Описание: Скин/модель: lola reindeer | pack.mcmeta: "Shit_JM was here"
+  Ресурсы: текстур=1, моделей(.geo.json)=3, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\slime\lola reindeer model-703-1-1735547295.rar
+
+[2] Magma.zip
+  Описание: Скин/модель: Magma | pack.mcmeta: "{ "pack": { "pack_format": 3, "description": "Magma | by @s8duoX  Doggy » Cowgirl" } }"
+  Ресурсы: текстур=2, моделей(.geo.json)=3, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 28; ключевые действия: blowjob, doggy, cum, undress, strip, dress, idle, walk, run, attack; примеры клипов: jumpair, null, jumpstart, jumpend, doggygoonbed, doggywait, doggyslow, doggystart
+  Источник(и): ResourcePackWeb\Magma.zip
+
+[3] minus8.zip
+  Описание: Скин/модель: minus8 (категория/путь: super mario / Minus 8 pack) | pack.mcmeta: "Koopa Girl from Minus 8 | by Resident Shiba"
+  Мульти-пак (персонажи): Allie, Bia, Jenny, Slime
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\super mario\Minus 8 pack\minus8.zip
+
+[4] Scp-999.zip
+  Описание: Скин/модель: Scp-999 (категория/путь: SCP / Scp-999) | pack.mcmeta: "Slime Girl Is SCP - 999"
+  Ресурсы: текстур=2, моделей(.geo.json)=3, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 28; ключевые действия: blowjob, doggy, cum, undress, strip, dress, idle, walk, run, attack; примеры клипов: jumpair, null, jumpstart, jumpend, doggywait, doggyslow, doggyfast, doggycum
+  Источник(и): ResourcePackOld\SCP\Scp-999\Scp-999.zip
+
+[5] Scrapped Babe.zip
+  Описание: Скин/модель: Scrapped Babe (категория/путь: Fazclaire's Nightclub Edition / Slime / Scrapped Babee) | pack.mcmeta: "Scrapped Babe by @A2BR"
+  Ресурсы: текстур=2, моделей(.geo.json)=3, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 28; ключевые действия: blowjob, doggy, cum, undress, strip, dress, idle, walk, run, attack; примеры клипов: doggygoonbed, doggywait, doggystart, doggyslow, doggyfast, doggycum, null, jumpstart
+  Источник(и): ResourcePackOld\Fazclaire's Nightclub Edition\Slime\Scrapped Babee\Scrapped Babe
+
+[6] slime koopa alt.zip
+  Описание: Скин/модель: slime koopa alt (категория/путь: super mario / Slime Girl as -8 Alt Koopa Troopa) | pack.mcmeta: "alt Koopa Girl from Minus 8  | by Resident Neco-Arc"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\super mario\Slime Girl as -8 Alt Koopa Troopa\slime koopa alt.zip
+
+[7] slime_koopa_alt (3).zip
+  Описание: Скин/модель: slime koopa alt (3) | pack.mcmeta: "alt Koopa Girl from Minus 8  | by Resident Shiba"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\slime\slime_koopa_alt (3).zip
+
+[8] Super mario.zip
+  Описание: Скин/модель: Super mario (категория/путь: super mario / mario) | pack.mcmeta: "Super Mario"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\super mario\mario\Super mario
+
+[9] Suu.zip
+  Описание: Скин/модель: Suu | pack.mcmeta: "Suu by Mozo"
+  Ресурсы: текстур=2, моделей(.geo.json)=3, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 28; ключевые действия: blowjob, doggy, cum, undress, strip, dress, idle, walk, run, attack; примеры клипов: jumpair, null, jumpstart, jumpend, doggywait, doggyslow, doggyfast, doggycum
+  Источник(и): ResourcePackDS\downloads\slime\Suu.zip
+
+[10] Vanilla_Slime.zip
+  Описание: Скин/модель: Vanilla Slime | pack.mcmeta: "More Vanilla looking Slime | by Daichi"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackWeb\Vanilla_Slime.zip

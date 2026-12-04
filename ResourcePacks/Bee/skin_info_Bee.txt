@@ -1,0 +1,97 @@
+=== СКИНЫ ПЕРСОНАЖА: Bee ===
+Всего уникальных скинов: 14
+============================================================
+
+[1] (Bee)queen pb +anim.zip
+  Описание: Скин/модель: (Bee)queen pb +anim | pack.mcmeta: "bee from solo farming by ToniCloud, @s8duoX, edit by Шизик из дурки"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 12; ключевые действия: cum, sex, idle, attack; примеры клипов: idle_has_chest, null, sex_start, sex_slow, sex_fast, sex_cum, throw_pearl, attack0
+  Источник(и): ResourcePackDS\New\(Bee)queen pb +anim.zip | ResourcePackWeb\(Bee)queen_pb_+anim.zip
+
+[2] Angel_Bee.zip
+  Описание: Скин/модель: Angel Bee | pack.mcmeta: "Angell Bee | by A2"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\bee\Angel_Bee.zip
+
+[3] Bee_Navi_Zelda_Replacer.zip
+  Описание: Скин/модель: Bee Navi Zelda Replacer (категория/путь: others / Bee Navi Zelda Replacer) | pack.mcmeta: "Bee as Navi from Zelda | by Viral"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\others\Bee Navi Zelda Replacer\Bee_Navi_Zelda_Replacer.zip | ResourcePackDS\downloads\bee\Bee_Navi_Zelda_Replacer (2).zip
+
+[4] BeeDrill(custom animation).zip
+  Описание: Скин/модель: BeeDrill(custom animation) (категория/путь: Pokemon / Bee / BeeDrill) | pack.mcmeta: "Bee as BeeDrill | by A@2"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 12; ключевые действия: cum, sex, idle, attack; примеры клипов: null, idle_has_chest, sex_slow, sex_fast, sex_start, sex_cum, throw_pearl, attack0
+  Источник(и): ResourcePackDS\downloads\bee\BeeDrill(custom animation).zip | ResourcePackDS\downloads\bia\BeeDrill(custom animation).zip | ResourcePackOld\Pokemon\Bee\BeeDrill\(1.1)BeeDrill.zip
+
+[5] buzz.zip
+  Описание: Скин/модель: buzz | pack.mcmeta: "Bee reskin, this is so shit"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\New\buzz.zip
+
+[6] Celeste.zip
+  Описание: Скин/модель: Celeste | pack.mcmeta: "text | by verffert"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackWeb\Celeste.zip
+
+[7] Clipsy.zip
+  Описание: Скин/модель: Clipsy (категория/путь: Fazclaire's Nightclub Edition / Bee / Clipsy) | pack.mcmeta: "Clipsy By @A2BR"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 12; ключевые действия: cum, sex, idle, attack; примеры клипов: null, idle_has_chest, sex_start, sex_slow, sex_fast, sex_cum, throw_pearl, attack0
+  Источник(и): ResourcePackOld\Fazclaire's Nightclub Edition\Bee\Clipsy\Clipsy
+
+[8] Fidget.zip
+  Описание: Скин/модель: Fidget (категория/путь: others / Fidget) | pack.mcmeta: "Fidget Bee | by Cake"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\others\Fidget\Fidget.zip | ResourcePackDS\downloads\bee\Fidget(2).zip
+
+[9] glQueen_rfof_2lPoisonous.zip
+  Описание: Скин/модель: glQueen rfof 2lPoisonous | pack.mcmeta: "model by ToniCloud"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 12; ключевые действия: cum, sex, idle, attack; примеры клипов: null, idle_has_chest, sex_slow, sex_fast, sex_start, sex_cum, throw_pearl, attack0
+  Источник(и): ResourcePackDS\downloads\bee\glQueen_rfof_2lPoisonous.zip
+
+[10] haloweenie (3).zip
+  Описание: Скин/модель: haloweenie (3) (категория/путь: OldOld) | pack.mcmeta: "Changes all the girls into haloween costumes | by Resident Shiba"
+  Мульти-пак (персонажи): Allie, Bee, Bia, Ellie, Galath, Jenny, Luna
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 12; ключевые действия: cum, sex, idle, attack; примеры клипов: null, idle_has_chest, sex_slow, sex_fast, sex_start, sex_cum, throw_pearl, attack0
+  Источник(и): ResourcePackDS\downloads\ellie\haloweenie (3).zip | ResourcePackOld\OldOld\haloweenie (3).zip
+
+[11] Lahla assets.zip
+  Описание: Скин/модель: Lahla assets (категория/путь: super mario / boo bee)
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 12; ключевые действия: cum, sex, idle, attack; примеры клипов: null, idle_has_chest, sex_slow, sex_fast, sex_cum, sex_start, throw_pearl, attack0
+  Источник(и): ResourcePackDS\downloads\bee\Lahla assets.zip | ResourcePackOld\super mario\boo bee\Lahla assets.zip
+
+[12] Maid Allay-563-1-1716523108.zip
+  Описание: Скин/модель: Maid Allay | pack.mcmeta: "Made by Shit_JM"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 12; ключевые действия: cum, sex, idle, attack; примеры клипов: null, idle_has_chest, sex_slow, sex_fast, sex_start, sex_cum, throw_pearl, attack0
+  Источник(и): ResourcePackDS\downloads\bee\Maid Allay-563-1-1716523108.rar
+
+[13] Moon.zip
+  Описание: Скин/модель: Moon (категория/путь: Fazclaire's Nightclub Edition / Bee / Moon) | pack.mcmeta: "Naughty boy... I will take good care of you~"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 12; ключевые действия: cum, sex, idle, attack; примеры клипов: null, idle_has_chest, sex_start, sex_slow, sex_fast, sex_cum, throw_pearl, attack0
+  Источник(и): ResourcePackOld\Fazclaire's Nightclub Edition\Bee\Moon\Moon.zip
+
+[14] Sun.zip
+  Описание: Скин/модель: Sun (категория/путь: Fazclaire's Nightclub Edition / Bee / Sun) | pack.mcmeta: "Hello there! How may I help you today?"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 12; ключевые действия: cum, sex, idle, attack; примеры клипов: null, idle_has_chest, sex_start, sex_slow, sex_fast, sex_cum, throw_pearl, attack0
+  Источник(и): ResourcePackOld\Fazclaire's Nightclub Edition\Bee\Sun\Sun.zip

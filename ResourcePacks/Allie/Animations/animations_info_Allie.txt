@@ -1,0 +1,15 @@
+=== АНИМАЦИИ ПЕРСОНАЖА: Allie ===
+Всего уникальных паков анимаций: 2
+============================================================
+
+[1] allie_anal_replacement.zip
+  Описание: Скин/модель: allie anal replacement (категория/путь: OldOld) | pack.mcmeta: "allie oral replacement  by sneck4510"
+  Файлы анимаций: assets/sexmod/animations/allie/allie.animation.json
+  Содержимое анимаций: всего клипов: 29; ключевые действия: deepthroat, cowgirl, cum, attack; примеры клипов: deepthroat_start, deepthroat_slow, summon, summon_sand, summon_normal, summon_normal_wait, rich_normal, summon_wait
+  Источник(и): ResourcePackOld\OldOld\allie_anal_replacement.zip | ResourcePackDS\Animation\allie_anal_replacement(2).zip
+
+[2] allie_anal_replacement_2.zip
+  Описание: Скин/модель: allie anal replacement (категория/путь: animations / Allie / allie anal replacement) | pack.mcmeta: "allie oral replacement  by sneck4510"
+  Файлы анимаций: assets/sexmod/animations/allie/allie.animation.json
+  Содержимое анимаций: всего клипов: 29; ключевые действия: deepthroat, cowgirl, cum, attack; примеры клипов: deepthroat_start, deepthroat_slow, summon, summon_sand, summon_normal, summon_normal_wait, rich_normal, summon_wait
+  Источник(и): ResourcePackOld\animations\Allie\allie anal replacement\allie_anal_replacement.zip

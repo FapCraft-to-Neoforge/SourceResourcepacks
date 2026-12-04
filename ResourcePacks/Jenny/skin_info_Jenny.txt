@@ -1,0 +1,1063 @@
+=== СКИНЫ ПЕРСОНАЖА: Jenny ===
+Всего уникальных скинов: 162
+============================================================
+
+[1] (1.1)BlackStar.zip
+  Описание: Скин/модель: (1.1)BlackStar | pack.mcmeta: "Jenny  is BlackFire  From DC - By A2br"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=106
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackDS\downloads\jenny\(1.1)BlackStar.zip
+
+[2] (1.1)StarFire.zip
+  Описание: Скин/модель: (1.1)StarFire | pack.mcmeta: "Jenny  is Starfire  From DC - By A2br"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=106
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackDS\downloads\jenny\(1.1)StarFire.zip
+
+[3] (1.5)(ShorHair)Bowsette.zip
+  Описание: Скин/модель: (1.5)(ShorHair)Bowsette (категория/путь: super mario / Bowsette) | pack.mcmeta: "Jenny is Bowsette from Supermario l By A2br"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=106
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, attack0
+  Источник(и): ResourcePackOld\super mario\Bowsette\(1.5)(ShorHair)Bowsette.zip
+
+[4] (1.5)Ada Wong.zip
+  Описание: Скин/модель: (1.5)Ada Wong (категория/путь: resident evil / Ada Wong) | pack.mcmeta: "Ada Wong Jenny By A2BR"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=106
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackDS\downloads\jenny\(1.5)Ada Wong.zip | ResourcePackOld\resident evil\Ada Wong\(FIXV2)Ada Wong.zip
+
+[5] (Fix) Christima Ballora.zip
+  Описание: Скин/модель: (Fix) Christima Ballora (категория/путь: Fazclaire's Nightclub Edition / Jenny / Christima Ballora) | pack.mcmeta: "Jenny As Ballora By A2Br"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=106
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackDS\downloads\jenny\(Fix) Christima Ballora.zip | ResourcePackWeb\Circus_Baby_Jenny.zip | ResourcePackOld\Fazclaire's Nightclub Edition\Jenny\Christima Ballora\(Fix) Christima Ballora.zip
+
+[6] 2B (1).zip
+  Описание: Скин/модель: 2B (1) (категория/путь: Nier automata / 2B (1)) | pack.mcmeta: "Jenny as 2B by Pudge Player and Resident Shiba"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\Nier automata\2B (1)\2B (1).zip
+
+[7] 2B_Shinobi.zip
+  Описание: Скин/модель: 2B Shinobi (категория/путь: Nier automata / 2B_Shinobi) | pack.mcmeta: "turns Jenny into 2B in Shinobi outfit  | by Pudge Player"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackOld\Nier automata\2B_Shinobi\2B_Shinobi.zip
+
+[8] Aayla_Secura.zip
+  Описание: Скин/модель: Aayla Secura (категория/путь: star wars / Aayla Secura) | pack.mcmeta: "Aayla for Jenny - JxstChloe"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fastwalk, fhappy, strip, null, attack0, attack1, attack2, throwpearl
+  Источник(и): ResourcePackOld\star wars\Aayla Secura\Aayla_Secura.zip | ResourcePackDS\downloads\jenny\Aayla-Secura-Jenny-Mod-Model (2).zip
+
+[9] Accurate-Christmas-Jenny-Mod-Model.zip
+  Описание: Скин/модель: Accurate-Christmas | pack.mcmeta: "Accurate Jenny (Christmas) by soorata_"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 39; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, blowjobthrust, blowjobcum, strip, null, doggygoonbed
+  Источник(и): ResourcePackDS\downloads\jenny\Accurate-Christmas-Jenny-Mod-Model.zip
+
+[10] Aki.zip
+  Описание: Скин/модель: Aki | pack.mcmeta: "§jMade by Chonkuna"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackDS\downloads\jenny\Aki.zip | ResourcePackDS\downloads\jenny\Aki-Jenny-Mod-Model.zip
+
+[11] Alex (I_'m Stuck Version).zip
+  Описание: Скин/модель: Alex (I 'm Stuck Version) (категория/путь: animations / jenny / Alex (I'm Stuck Version)) | pack.mcmeta: "Jenny » Alex + 'Im Stuck' Animation | by soorata_"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 39; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, blowjobthrust, blowjobcum, doggygoonbed, strip, null
+  Источник(и): ResourcePackDS\downloads\jenny\Alex (I_'m Stuck Version).zip | ResourcePackWeb\Alex_Jenny.zip | ResourcePackOld\animations\jenny\Alex (I'm Stuck Version)\Alex (I'm Stuck Version).zip
+
+[12] Alex_Bunny_Jenny.zip
+  Описание: Скин/модель: Alex Bunny Jenny | pack.mcmeta: "real"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackWeb\Alex_Bunny_Jenny.zip
+
+[13] Amber_Green_New_Jenny.zip
+  Описание: Скин/модель: Amber Green New Jenny | pack.mcmeta: "Jenny » Amber Green (New ver.) (SlipperyT) | soorata_"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 40; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, blowjobthrust, blowjobcum, null, paizuri_start, paizuri_slow
+  Источник(и): ResourcePackWeb\Amber_Green_New_Jenny.zip
+
+[14] Android_18_A.zip
+  Описание: Скин/модель: Android 18 A | pack.mcmeta: "Android_18| by 4shyan"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackWeb\Android_18_A.zip
+
+[15] Ankha-Cat-Jenny-Mod-Model.zip
+  Описание: Скин/модель: Ankha-Cat (категория/путь: animal crossing / ankha cat model for jenny) | pack.mcmeta: "Shift_JM is dead"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\jenny\Ankha-Cat-Jenny-Mod-Model.zip | ResourcePackOld\animal crossing\ankha cat model for jenny\ankha cat model-704-1-1735547722.rar
+
+[16] Asa_and_Yoru.1.1.zip
+  Описание: Скин/модель: Asa and Yoru.1.1 | pack.mcmeta: "Jenny as Mitaka Asa/Yoru | by Ghost"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 35; ключевые действия: paizuri, blowjob, doggy, cum, ride, strip, idle, walk, run, attack; примеры клипов: fhappy, payment, blowjobsuck, null, attack0, attack1, attack2, downed
+  Источник(и): ResourcePackDS\downloads\jenny\Asa_and_Yoru.1.1.zip | ResourcePackDS\downloads\jenny\Asa-Mitaka-Jenny-Mod-Model.zip
+
+[17] ashley_succubi_shygal_outfit.zip
+  Описание: Скин/модель: ashley succubi shygal outfit (категория/путь: super mario / ashley shygal) | pack.mcmeta: "sex when?"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\super mario\ashley shygal\ashley shygal.zip::ashley shygal/ashley_succubi_shygal_outfit.zip
+
+[18] asuna.zip
+  Описание: Скин/модель: asuna | pack.mcmeta: "Asuna| by 4shyan Link:patreon.com/4shy"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackWeb\asuna.zip
+
+[19] Asuna_V1_Jenny.zip
+  Описание: Скин/модель: Asuna V1 Jenny | pack.mcmeta: "Asuna| by 4shyan"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackWeb\Asuna_V1_Jenny.zip
+
+[20] Azu.zip
+  Описание: Скин/модель: Azu | pack.mcmeta: "UwU"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\New\Azu.zip | ResourcePackDS\downloads\jenny\Halloween-Blair-Azu-Jenny-Mod-Model.zip
+
+[21] Beelzebub-Jenny-Mod-Model.zip
+  Описание: Скин/модель: Beelzebub | pack.mcmeta: "Made by Azu"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 37; ключевые действия: paizuri, blowjob, doggy, cum, ride, strip, idle, walk, run, attack; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackDS\downloads\jenny\Beelzebub-Jenny-Mod-Model.zip
+
+[22] bonfie.zip
+  Описание: Скин/модель: bonfie | pack.mcmeta: "bonfie | by 4shyan"
+  Ресурсы: текстур=18, моделей(.geo.json)=14, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 37; ключевые действия: paizuri, blowjob, doggy, cum, ride, strip, idle, walk, run, attack; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackWeb\bonfie.zip
+
+[23] bonnie.zip
+  Описание: Скин/модель: bonnie | pack.mcmeta: "Bia as Chica Made by §v@Franz"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackDS\downloads\jenny\bonnie.zip
+
+[24] bonnie_2.zip
+  Описание: Скин/модель: bonnie (категория/путь: Fazclaire's Nightclub Edition / Jenny / Bonnie) | pack.mcmeta: "Bia as Bonnie"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackOld\Fazclaire's Nightclub Edition\Jenny\Bonnie\bonnie.zip
+
+[25] Brazil_Miku_by_URTFF7.zip
+  Описание: Скин/модель: Brazil Miku by URTFF7 | pack.mcmeta: "Brazil Miku by URTFF7"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 39; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, strip, null, doggygoonbed, doggywait, doggystart
+  Источник(и): ResourcePackDS\New\Brazil_Miku_by_URTFF7.zip
+
+[26] Bunny Outifit Ellie and Eliot.zip
+  Описание: Скин/модель: Bunny Outifit Ellie and Eliot | pack.mcmeta: "Eliot & Ellie - By A2"
+  Мульти-пак (персонажи): Ellie, Jenny
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=106
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackDS\downloads\ellie\Bunny Outifit Ellie and Eliot.zip
+
+[27] Bunny-Girl-Jenny-Mod-Model.zip
+  Описание: Скин/модель: Bunny-Girl | pack.mcmeta: "Jenny as Bunny Girl | by resident_femboy"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 39; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackDS\downloads\jenny\Bunny-Girl-Jenny-Mod-Model.zip
+
+[28] Butcher_Vanity_Jenny.zip
+  Описание: Скин/модель: Butcher Vanity Jenny | pack.mcmeta: "pack by memety,im took a new level"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackWeb\Butcher_Vanity_Jenny.zip
+
+[29] Calamitas-Jenny-Mod-Model.zip
+  Описание: Скин/модель: Calamitas | pack.mcmeta: "Calamitas| by Ishka"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\jenny\Calamitas-Jenny-Mod-Model.zip
+
+[30] Cap-Wearing Mita.zip
+  Описание: Скин/модель: Cap-Wearing Mita (категория/путь: MiSide / Cap-Wearing Mita) | pack.mcmeta: "MITA KEPOCHKA FROM MISIDE OMG:0 | By ÐᎯℕISSI爪⊗"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\MiSide\Cap-Wearing Mita\Cap-Wearing Mita.zip
+
+[31] Cat-Robin-Jenny-Mod-Model.zip
+  Описание: Скин/модель: Cat-Robin | pack.mcmeta: "Robin - Jenny - By A2"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=106
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, doggycum, doggyfast_hard, doggyfast_soft, doggyslow
+  Источник(и): ResourcePackDS\downloads\jenny\Cat-Robin-Jenny-Mod-Model.zip
+
+[32] chara.zip
+  Описание: Скин/модель: chara (категория/путь: undertale-Deltarune / Jenny / Chara) | pack.mcmeta: "Jenny as Chara from Undertale  | by Resident Shiba"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\undertale-Deltarune\Jenny\Chara\chara.zip
+
+[33] Chara_2.zip
+  Описание: Скин/модель: Chara (категория/путь: undertale-Deltarune / Jenny / Charaa) | pack.mcmeta: "made by Frisk"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackOld\undertale-Deltarune\Jenny\Charaa\Chara
+
+[34] chara_3.zip
+  Описание: Скин/модель: chara (категория/путь: undertale-Deltarune / Jenny / Charaaa) | pack.mcmeta: "Jenny as Chara from Undertale  | by Resident Shiba"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\undertale-Deltarune\Jenny\Charaaa\chara.zip
+
+[35] ChelGoth-Jenny-Mod-Model.zip
+  Описание: Скин/модель: ChelGoth | pack.mcmeta: "Chel - GJenny - By A2"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackDS\downloads\jenny\ChelGoth-Jenny-Mod-Model.zip
+
+[36] Chi Chi.zip
+  Описание: Скин/модель: Chi Chi (категория/путь: Dragon ball / Chi Chi) | pack.mcmeta: "﻿{   "pack": {     "pack_format": 3,     "description": "Chi Chi as Jenny | made by Alex"   } }"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\Dragon ball\Chi Chi\Chi Chi.zip
+
+[37] Colette-Jenny-Mod-Model.zip
+  Описание: Скин/модель: Colette | pack.mcmeta: "Jenny to Mita | by Fre@k"
+  Ресурсы: текстур=4, моделей(.geo.json)=3, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackDS\downloads\jenny\Colette-Jenny-Mod-Model.zip
+
+[38] Colette.zip
+  Описание: Скин/модель: Colette (категория/путь: Brawl Stars / Jenny / Colette) | pack.mcmeta: "Jenny to Mita | by Fre@k"
+  Ресурсы: текстур=4, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackDS\New\Colette.zip | ResourcePackOld\Brawl Stars\Jenny\Colette\Colette.zip
+
+[39] Creeper_Girl_Jenny.zip
+  Описание: Скин/модель: Creeper Girl Jenny | pack.mcmeta: "{     "pack": {         "pack_format": 3,         "description": "Creeper as Jenny  By A2BR",         "autho"
+  Ресурсы: текстур=3, моделей(.geo.json)=3, звуков=106
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, strip, null, attack0, attack1, attack2
+  Источник(и): ResourcePackWeb\Creeper_Girl_Jenny.zip
+
+[40] Delta.zip
+  Описание: Скин/модель: Delta | pack.mcmeta: "Delta| by Toast"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: doggystart, doggyslow, doggyfast_soft, doggyfast_hard, doggycum, fhappy, blowjobintro, blowjobsuck
+  Источник(и): ResourcePackDS\New\Delta.zip
+
+[41] Don-Quixote-Jenny-Mod-Model.zip
+  Описание: Скин/модель: Don-Quixote | pack.mcmeta: "Don Quixote"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\jenny\Don-Quixote-Jenny-Mod-Model.zip
+
+[42] DOOOON.zip
+  Описание: Скин/модель: DOOOON | pack.mcmeta: "Don Quixote"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\New\DOOOON.zip
+
+[43] Dorothy-Jenny-Mod-Model (1).zip
+  Описание: Скин/модель: Dorothy (1) | pack.mcmeta: "Dorothy| by 4shyan  xXEDenXx"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\jenny\Dorothy-Jenny-Mod-Model (1).zip
+
+[44] Downed-Jenny-masturbating.zip
+  Описание: Скин/модель: Downed-Jenny-masturbating (категория/путь: animations / jenny / Downed-Jenny-masturbating) | pack.mcmeta: "{     "pack": {         "description": "Сбитая с ног Дженни мастурбирует. by __IIe4eHe4Ka__",         "pack_format": 3,"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackOld\animations\jenny\Downed-Jenny-masturbating\Downed-Jenny-masturbating.zip
+
+[45] elegg_(nikke).zip
+  Описание: Скин/модель: elegg (nikke) (категория/путь: others / elegg_(nikke)) | pack.mcmeta: "Rabbit| by Toast"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\jenny\elegg_(nikke).zip | ResourcePackOld\others\elegg_(nikke)\elegg_(nikke).zip
+
+[46] Elegg_V2_Jenny.zip
+  Описание: Скин/модель: Elegg V2 Jenny | pack.mcmeta: "Elegg as Jenny & A2"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=106
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fastwalk, fhappy, blowjobintro, blowjobsuck, blowjobthrust, blowjobcum, strip, null
+  Источник(и): ResourcePackWeb\Elegg_V2_Jenny.zip
+
+[47] Ellen.zip
+  Описание: Скин/модель: Ellen (категория/путь: zenless zone zero / jenny / Ellen jenny) | pack.mcmeta: "Ellen| by Toast"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, attack0
+  Источник(и): ResourcePackOld\zenless zone zero\jenny\Ellen jenny\Ellen.zip
+
+[48] Ellen_Joe.zip
+  Описание: Скин/модель: Ellen Joe | pack.mcmeta: "﻿{     "pack": {         "pack_format": 3,         "description": "Jenny as Ellen Joe From ZZZ |  by Fr"
+  Ресурсы: текстур=5, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, strip, null, attack0, attack1, attack2, throwpearl, downed
+  Источник(и): ResourcePackWeb\Ellen_Joe.zip
+
+[49] EllenBunny.zip
+  Описание: Скин/модель: EllenBunny | pack.mcmeta: "Ellen| by Toast"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, attack0
+  Источник(и): ResourcePackDS\New\EllenBunny.zip
+
+[50] emo_kitty.zip
+  Описание: Скин/модель: emo kitty | pack.mcmeta: "Jenny as EmoKitty | by My Honest Reaction"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackDS\downloads\jenny\emo_kitty.zip
+
+[51] Female_Astolfo_Jenny.zip
+  Описание: Скин/модель: Female Astolfo Jenny | pack.mcmeta: "Jenny as Astolfo | by My Honest Reaction"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackWeb\Female_Astolfo_Jenny.zip
+
+[52] Fenrys.zip
+  Описание: Скин/модель: Fenrys | pack.mcmeta: "Jenny as Fenrys by Komoda"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackDS\downloads\jenny\Fenrys.zip
+
+[53] Fern_Jenny.zip
+  Описание: Скин/модель: Fern Jenny | pack.mcmeta: "##» jennymodcraft.com «## ▪ Patreon: !!JennyCraft!!"
+  Ресурсы: текстур=17, моделей(.geo.json)=14, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: клипы не распознаны (возможно нестандартный или пустой JSON)
+  Источник(и): ResourcePackWeb\Fern_Jenny.zip
+
+[54] Fionna-Jenny-Mod-Model.zip
+  Описание: Скин/модель: Fionna | pack.mcmeta: "Jenny as Fionna | by My Honest Reaction"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\jenny\Fionna-Jenny-Mod-Model.zip
+
+[55] Fionna_Jenny.zip
+  Описание: Скин/модель: Fionna Jenny | pack.mcmeta: "Jenny as Fionna [Remastered] | by Ghost"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackWeb\Fionna_Jenny.zip
+
+[56] FireKeeper for Jenny_.zip
+  Описание: Скин/модель: FireKeeper (категория/путь: others / FireKeeper Dark Souls 3) | pack.mcmeta: "Made by Core, Discord: coreaok"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\others\FireKeeper Dark Souls 3\FireKeeper for Jenny_.zip
+
+[57] FK-Halloween-Jenny-Mod-Model.zip
+  Описание: Скин/модель: FK-Halloween | pack.mcmeta: "Fenny krueger| by 4shyan Link:patreon.com/4shy"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\jenny\FK-Halloween-Jenny-Mod-Model.zip
+
+[58] Forager.zip
+  Описание: Скин/модель: Forager (категория/путь: others / Forager) | pack.mcmeta: "Jenny as Forager | by Kxmoda"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=106
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackOld\others\Forager\Forager.zip
+
+[59] Frenni (FapNAF).zip
+  Описание: Скин/модель: Frenni (FapNAF) | pack.mcmeta: "(J_M_wA) ⒷⓎ GM⛧NG"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=93
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 37; ключевые действия: paizuri, blowjob, doggy, cum, ride, strip, idle, walk, run, attack; примеры клипов: blowjobintro, blowjobsuck, blowjobthrust, blowjobcum, paizuri_start, paizuri_slow, paizuri_fast, paizuri_cum
+  Источник(и): ResourcePackDS\New\Frenni (FapNAF).zip
+
+[60] Frenni.zip
+  Описание: Скин/модель: Frenni (категория/путь: Fazclaire's Nightclub Edition / Jenny / Freddi) | pack.mcmeta: "Frenni by @A2BR"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=93
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 37; ключевые действия: paizuri, blowjob, doggy, cum, ride, strip, idle, walk, run, attack; примеры клипов: blowjobintro, blowjobsuck, blowjobthrust, blowjobcum, paizuri_start, paizuri_slow, paizuri_fast, paizuri_cum
+  Источник(и): ResourcePackOld\Fazclaire's Nightclub Edition\Jenny\Freddi\Frenni
+
+[61] Frisk jenny.zip
+  Описание: Скин/модель: Frisk jenny (категория/путь: undertale-Deltarune / Jenny / Frisk jenny) | pack.mcmeta: "frisk Jenny by sneck4510"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\undertale-Deltarune\Jenny\Frisk jenny\Frisk jenny.zip
+
+[62] Ganyu-Jenny-Mod-Model.zip
+  Описание: Скин/модель: Ganyu | pack.mcmeta: "Ganyu| 4shyan and  xXEDenXx"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\jenny\Ganyu-Jenny-Mod-Model.zip
+
+[63] GanYu.zip
+  Описание: Скин/модель: GanYu (категория/путь: Genshin Impact / Jenny / GanYu) | pack.mcmeta: "Jenny to Gan Yu from GI by __IIe4eHe4Ka__"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\Genshin Impact\Jenny\GanYu\GanYu.zip
+
+[64] gothicc (2).zip
+  Описание: Скин/модель: gothicc (2) | pack.mcmeta: "Jenny as a  Goth clown | by Resident Shiba"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\jenny\gothicc (2).zip
+
+[65] Grace_Christmas_Version.zip
+  Описание: Скин/модель: Grace Christmas Version | pack.mcmeta: "made by Shift_JM"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackWeb\Grace_Christmas_Version.zip
+
+[66] Grok-AI-Jenny-Mod-Model-Fix.zip
+  Описание: Скин/модель: Grok-AI-Fix | pack.mcmeta: "Grox Ai| by 4shyan Link:patreon.com/4shy"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\jenny\Grok-AI-Jenny-Mod-Model-Fix.zip
+
+[67] Halloween-Jenny-Mod-Model.zip
+  Описание: Скин/модель: Halloween | pack.mcmeta: "Jenny Halloween outfit"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\jenny\Halloween-Jenny-Mod-Model.zip
+
+[68] haloweenie (3).zip
+  Описание: Скин/модель: haloweenie (3) (категория/путь: OldOld) | pack.mcmeta: "Changes all the girls into haloween costumes | by Resident Shiba"
+  Мульти-пак (персонажи): Allie, Bee, Bia, Ellie, Galath, Jenny, Luna
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\ellie\haloweenie (3).zip | ResourcePackOld\OldOld\haloweenie (3).zip
+
+[69] Have Fun D - xkosiako.zip
+  Описание: Скин/модель: Have Fun D - xkosiako (категория/путь: animations / jenny / Jenny X Warden) | pack.mcmeta: "Jenny x Warden Doggy by sneck4510"
+  Ресурсы: текстур=1, моделей(.geo.json)=1, звуков=8
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackDS\Animation\Have Fun D - xkosiako.zip | ResourcePackOld\animations\jenny\Jenny X Warden\Jenny x Warden.zip
+
+[70] Helltaker_Modeus.zip
+  Описание: Скин/модель: Helltaker Modeus (категория/путь: others / Helltaker_Modeus) | pack.mcmeta: "Change Jenny to Modaeus from Helltaker.(This is for practice.)"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackDS\New\Helltaker_Modeus.zip | ResourcePackOld\others\Helltaker_Modeus\Helltaker_Modeus.zip
+
+[71] Hina Blue Archive.zip
+  Описание: Скин/модель: Hina Blue Archive | pack.mcmeta: "Jenny to Hina | by Fre@k"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 39; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, strip, null, doggygoonbed, doggywait, doggystart
+  Источник(и): ResourcePackDS\downloads\jenny\Hina Blue Archive.zip
+
+[72] hinata.zip
+  Описание: Скин/модель: hinata (категория/путь: Naruto / hinata) | pack.mcmeta: "Hinata > Jennye - By A2"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackOld\Naruto\hinata\hinata.zip
+
+[73] hinataFixArmor.zip
+  Описание: Скин/модель: hinataFixArmor (категория/путь: Naruto / hinata) | pack.mcmeta: "Hinata > Jennye - By A2"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackOld\Naruto\hinata\hinataFixArmor.zip
+
+[74] I took it out of my head1.0.zip
+  Описание: Скин/модель: I took it out of my head1.0 | pack.mcmeta: "Jenny | by Bandryut"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\jenny\I took it out of my head1.0.zip
+
+[75] Impie_Colette.zip
+  Описание: Скин/модель: Impie Colette (категория/путь: Brawl Stars / Jenny) | pack.mcmeta: "by _mikolop_"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\Brawl Stars\Jenny\Impie_Colette.rar
+
+[76] Jane For Jenny.zip
+  Описание: Скин/модель: Jane (категория/путь: zenless zone zero / jenny / Jein Dou jenny) | pack.mcmeta: "Made by Core, Telegram: focorge"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\New\Jane For Jenny.zip | ResourcePackDS\downloads\jenny\Jane-Doe-Model-For-Jenny.zip | ResourcePackWeb\Jane_For_Jenny.zip
+
+[77] jenny_allay.zip
+  Описание: Скин/модель: jenny allay | pack.mcmeta: "🅹🅴🅽🅽🆈 🅰🅻🅻a🆈 by sneck5410"
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\jenny\jenny_allay.zip
+
+[78] Jenny_Belle.zip
+  Описание: Скин/модель: Jenny Belle | pack.mcmeta: "﻿{"pack":{"pack_format":3,"description":"Jenny Belle's Model | by Steve"}}"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=106
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 39; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, blowjobthrust, blowjobcum, strip, null, doggygoonbed
+  Источник(и): ResourcePackWeb\Jenny_Belle.zip
+
+[79] Jenny_Monika.zip
+  Описание: Скин/модель: Jenny Monika (категория/путь: Doki Doki Literature Club! / Jenny_Monika) | pack.mcmeta: "Gaming Server Pack"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\Doki Doki Literature Club!\Jenny_Monika\Jenny_Monika.zip
+
+[80] Jenny_Monika_fixed.zip
+  Описание: Скин/модель: Jenny Monika fixed (категория/путь: Doki Doki Literature Club! / Jenny_Monika) | pack.mcmeta: "Made By Playstation Enjoyer"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\Doki Doki Literature Club!\Jenny_Monika\Jenny_Monika_fixed.zip
+
+[81] jenny_peach.zip
+  Описание: Скин/модель: jenny peach (категория/путь: super mario / jenny_peach) | pack.mcmeta: "examplemod resources"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 37; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: backwards_walk, fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait
+  Источник(и): ResourcePackOld\super mario\jenny_peach\jenny_peach.zip
+
+[82] Jenny_PLOV__BJ__DG.zip
+  Описание: Скин/модель: Jenny PLOV  BJ  DG (категория/путь: animations / jenny / Jenny_PLOV__BJ__DG) | pack.mcmeta: "POV Jenny Blowjob & Doggy | make poses in POV"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, blowjobthrust, blowjobcum, doggygoonbed, strip, null
+  Источник(и): ResourcePackOld\animations\jenny\Jenny_PLOV__BJ__DG\Jenny_PLOV__BJ__DG.zip
+
+[83] jenny_puro_v2.zip
+  Описание: Скин/модель: jenny puro v2 (категория/путь: others / jenny_puro_v2) | pack.mcmeta: "puro!!!"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackOld\others\jenny_puro_v2\jenny_puro_v2.zip
+
+[84] JENNY_X_BIA(v2).zip
+  Описание: Скин/модель: JENNY X BIA(v2) | pack.mcmeta: "JENNY X BIA(Doggy) by R3N471"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=5
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackWeb\JENNY_X_BIA(v2).zip
+
+[85] JennySuccub by Elpers_Dais.zip
+  Описание: Скин/модель: JennySuccub by Elpers Dais | pack.mcmeta: "made by Dr.JiggleWiggle"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\New\JennySuccub by Elpers_Dais.zip
+
+[86] Kakania.zip
+  Описание: Скин/модель: Kakania (категория/путь: others / Kakania) | pack.mcmeta: "made by Dr.JiggleWiggle"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\others\Kakania\Kakania.zip
+
+[87] komi.zip
+  Описание: Скин/модель: komi | pack.mcmeta: "jenny as Komi San by Resident Neco Arc"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackDS\downloads\jenny\komi.zip
+
+[88] koopa.zip
+  Описание: Скин/модель: koopa (категория/путь: super mario / Jenny as -8 Koopa Troopa) | pack.mcmeta: "Koopa Girl from Minus 8 | by Resident Shiba"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 37; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackOld\super mario\Jenny as -8 Koopa Troopa\koopa.zip
+
+[89] Leyley-Bikini-Jenny-Mod-Model.zip
+  Описание: Скин/модель: Leyley-Bikini (категория/путь: others / Leyley (The Coffin of Andy and Leyley)) | pack.mcmeta: "Jenny as leyley | by My Honest Reaction"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\jenny\Leyley-Bikini-Jenny-Mod-Model.zip | ResourcePackOld\others\Leyley (The Coffin of Andy and Leyley)\Leyley_bikini.zip
+
+[90] Leyley_casual.zip
+  Описание: Скин/модель: Leyley casual (категория/путь: others / Leyley (The Coffin of Andy and Leyley)) | pack.mcmeta: "Jenny as leyley | by My Honest Reaction"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\others\Leyley (The Coffin of Andy and Leyley)\Leyley_casual.zip
+
+[91] Lneta.zip
+  Описание: Скин/модель: Lneta (категория/путь: others / Lneta Jenny) | pack.mcmeta: "Made By Playstation Enjoyer"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\others\Lneta Jenny\Lneta.zip
+
+[92] Lneta_fixedtexture.zip
+  Описание: Скин/модель: Lneta fixedtexture (категория/путь: others / Lneta Jenny) | pack.mcmeta: "Made By Playstation Enjoyer"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\others\Lneta Jenny\Lneta_fixedtexture.zip
+
+[93] Lomik.zip
+  Описание: Скин/модель: Lomik | pack.mcmeta: "Lomik| by Toast"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, attack0
+  Источник(и): ResourcePackDS\New\Lomik.zip
+
+[94] Lucy-Cyberpunk-Jenny-Mod-Model.zip
+  Описание: Скин/модель: Lucy-Cyberpunk (категория/путь: cyberpunk edgerunners / Lucy(Cyberpunk)) | pack.mcmeta: "Jenny as Lucy | by Kxmoda"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=106
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackDS\downloads\jenny\Lucy-Cyberpunk-Jenny-Mod-Model.zip | ResourcePackOld\cyberpunk edgerunners\Lucy(Cyberpunk)\Lucy(Cyberpunk).zip
+
+[95] M18_Hellcat.zip
+  Описание: Скин/модель: M18 Hellcat | pack.mcmeta: "Ellen| by Toast"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\New\M18_Hellcat.zip
+
+[96] MacDonaldWorker.zip
+  Описание: Скин/модель: MacDonaldWorker | pack.mcmeta: "Mcdonalds worker by Toast (Idea from ppl in disc)"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackDS\New\MacDonaldWorker.zip
+
+[97] Maffet.zip
+  Описание: Скин/модель: Maffet (категория/путь: undertale-Deltarune / Jenny / Maffet) | pack.mcmeta: "Muffet (anim 2) >> Jenny - by JxstChloe"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=89
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 61; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, sex, strip, idle, walk; примеры клипов: animation.sitting_sex_slow, animation.sitting_fast_idle, animation.sitting_fast_idle2, animation.sitting_fast_animated, animation.paizuri_1, animation.paizuri_2, animation.paizuri_3, animation.behind_sex
+  Источник(и): ResourcePackOld\undertale-Deltarune\Jenny\Maffet\Maffet.zip
+
+[98] Marin_Kitagawa_URTFF7.zip
+  Описание: Скин/модель: Marin Kitagawa URTFF7 | pack.mcmeta: "Marin Kitagawa Jenny by URTFF7"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 40; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobsuck, strip, null, doggygoonbed, doggywait, doggystart, doggyslow
+  Источник(и): ResourcePackWeb\Marin_Kitagawa_URTFF7.zip
+
+[99] MeiChubby.zip
+  Описание: Скин/модель: MeiChubby (категория/путь: others / MeiChubby) | pack.mcmeta: "Jenny as a Overwatch MeiChubby  | by A2"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackOld\others\MeiChubby\MeiChubby.zip
+
+[100] melina.zip
+  Описание: Скин/модель: melina (категория/путь: Elden Ring / melina) | pack.mcmeta: "melina jenny"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\Elden Ring\melina\melina
+
+[101] Memcho Jennny.zip
+  Описание: Скин/модель: Memcho Jennny | pack.mcmeta: "Memcho for Jenny by WwEVAER"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\jenny\Memcho Jennny.zip
+
+[102] meowskulls.zip
+  Описание: Скин/модель: meowskulls (категория/путь: fortnite / Jenny as Meowskulls) | pack.mcmeta: "Jenny as meowskulls from Fortnite | by Resident Neco-Arc"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\fortnite\Jenny as Meowskulls\meowskulls.zip
+
+[103] Mimi-Sentry-Jenny-Mod-Model.zip
+  Описание: Скин/модель: Mimi-Sentry | pack.mcmeta: "this is a commission"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\jenny\Mimi-Sentry-Jenny-Mod-Model.zip | ResourcePackWeb\Mimi_Sentry_Jenny.zip
+
+[104] mimisentry.zip
+  Описание: Скин/модель: mimisentry (категория/путь: others / mimi sentry model for jenny) | pack.mcmeta: "blank"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\New\mimisentry.zip | ResourcePackOld\others\mimi sentry model for jenny\mimi sentry model-707-1-1735603995.rar
+
+[105] minus8.zip
+  Описание: Скин/модель: minus8 (категория/путь: super mario / Minus 8 pack) | pack.mcmeta: "Koopa Girl from Minus 8 | by Resident Shiba"
+  Мульти-пак (персонажи): Allie, Bia, Jenny, Slime
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 37; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackOld\super mario\Minus 8 pack\minus8.zip
+
+[106] Mita.zip
+  Описание: Скин/модель: Mita (категория/путь: MiSide / Mita) | pack.mcmeta: "Jenny to Mita | by Fre@k"
+  Ресурсы: текстур=4, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 39; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, strip, null, doggygoonbed, doggywait, doggystart
+  Источник(и): ResourcePackWeb\Mita.zip | ResourcePackOld\MiSide\Mita\Mita.zip
+
+[107] Mitsuri.zip
+  Описание: Скин/модель: Mitsuri | pack.mcmeta: "Mitsuri| by Toast"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackDS\New\Mitsuri.zip
+
+[108] Mona-Jenny-Mod-Model.zip
+  Описание: Скин/модель: Mona | pack.mcmeta: "Mona| 4shyan and  xXEDenXx"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\jenny\Mona-Jenny-Mod-Model.zip
+
+[109] Mori_-_Fapcraft.zip
+  Описание: Скин/модель: Mori | pack.mcmeta: "Jenny as Mori | @soorata - Resident Shiba"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 39; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, blowjobthrust, blowjobcum, doggygoonbed, strip, null
+  Источник(и): ResourcePackDS\downloads\jenny\Mori_-_Fapcraft.zip
+
+[110] N-time-Jenny-Mod-Model.zip
+  Описание: Скин/модель: N-time | pack.mcmeta: "Made by IARRUS"
+  Ресурсы: текстур=5, моделей(.geo.json)=2, звуков=106
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackDS\downloads\jenny\N-time-Jenny-Mod-Model.zip | ResourcePackWeb\N-time.zip
+
+[111] Nicole.zip
+  Описание: Скин/модель: Nicole (категория/путь: zenless zone zero / jenny / Nicole) | pack.mcmeta: "Nicole| by Toast"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: doggygoonbed, doggywait, doggystart, doggyslow, doggyfast_hard, doggycum, fhappy, blowjobintro
+  Источник(и): ResourcePackDS\New\Nicole.zip | ResourcePackDS\downloads\jenny\Nicole-Demara-Jenny-Mod-Model.zip | ResourcePackWeb\Nicole.zip
+
+[112] nier_automata_2.zip
+  Описание: Скин/модель: nier automata 2 (категория/путь: Nier automata / nier_automata_2) | pack.mcmeta: "2B 2P and 9s from Nier Automata | by Resident Shiba and Киборг"
+  Мульти-пак (персонажи): Allie, Bia, Ellie, Jenny
+  Ресурсы: текстур=2, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackWeb\nier_automata_2.zip | ResourcePackOld\Nier automata\nier_automata_2\nier_automata_2.zip
+
+[113] Nurse_Jenny.zip
+  Описание: Скин/модель: Nurse Jenny
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackWeb\Nurse_Jenny.zip
+
+[114] Pomni-free.zip
+  Описание: Скин/модель: Pomni-free (категория/путь: OldOld) | pack.mcmeta: "pomni| by 4shyan Link:patreon.com/4shy"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\jenny\Pomni-free.zip | ResourcePackOld\OldOld\Pomni-free.zip
+
+[115] Pomni_Full_A.zip
+  Описание: Скин/модель: Pomni Full A | pack.mcmeta: "pomni| by 4shyan"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackWeb\Pomni_Full_A.zip
+
+[116] Pyra-Jenny-Mod-Model.zip
+  Описание: Скин/модель: Pyra | pack.mcmeta: "Jenny is Pyra  from Supermario l By A2br"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=106
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, attack0
+  Источник(и): ResourcePackDS\downloads\jenny\Pyra-Jenny-Mod-Model.zip
+
+[117] Raiju-Jenny-Mod-Model.zip
+  Описание: Скин/модель: Raiju | pack.mcmeta: "Raiju || Jenny - By Kxmoda"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=106
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackDS\downloads\jenny\Raiju-Jenny-Mod-Model.zip
+
+[118] Raphtalia-Jenny-Mod-Model.zip
+  Описание: Скин/модель: Raphtalia | pack.mcmeta: "Raftalia Jenny by THE UGOLEK"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\jenny\Raphtalia-Jenny-Mod-Model.zip
+
+[119] Raya Aber.zip
+  Описание: Скин/модель: Raya Aber | pack.mcmeta: "Raya Aber| by verffert"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\New\Raya Aber.zip
+
+[120] Redhood.zip
+  Описание: Скин/модель: Redhood (категория/путь: blacksouls / Redhood Jenny) | pack.mcmeta: "By Doidolist"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=5
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, strip, null, attack0, attack1, attack2, throwpearl, downed
+  Источник(и): ResourcePackDS\New\Redhood.zip | ResourcePackOld\blacksouls\Redhood Jenny\Redhood.zip | ResourcePackDS\downloads\jenny\Redhood-Jenny-Mod-Model (1).zip
+
+[121] reimu model-722-1-1735778248.zip
+  Описание: Скин/модель: reimu (категория/путь: others / reimu model for jenny)
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\others\reimu model for jenny\reimu model-722-1-1735778248.rar
+
+[122] Rin_Tohsaka.zip
+  Описание: Скин/модель: Rin Tohsaka | pack.mcmeta: "§jJenny>Rin Made by Chonkuna"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackDS\downloads\jenny\Rin_Tohsaka.zip | ResourcePackDS\downloads\jenny\Rin-Tohsaka-Jenny-Mod-Model.zip
+
+[123] Robin-Jenny-Mod-Model.zip
+  Описание: Скин/модель: Robin | pack.mcmeta: "Robin - Jenny - By A2"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=106
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, doggycum, doggyfast_hard, doggyfast_soft, doggyslow
+  Источник(и): ResourcePackDS\downloads\jenny\Robin-Jenny-Mod-Model.zip
+
+[124] roskomnadzortyan-jenny.zip
+  Описание: Скин/модель: roskomnadzortyan-jenny | pack.mcmeta: "Made by Azu"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\New\roskomnadzortyan-jenny.zip
+
+[125] Royal!Temmie.zip
+  Описание: Скин/модель: Royal!Temmie | pack.mcmeta: "Royal!Temmie by LVOV"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\New\Royal!Temmie.zip
+
+[126] schoolshirt (or maybe OL) jenny.zip
+  Описание: Скин/модель: schoolshirt (or maybe OL) jenny | pack.mcmeta: "Jenny Template"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=106
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackDS\New\schoolshirt (or maybe OL) jenny.zip
+
+[127] Senko.zip
+  Описание: Скин/модель: Senko | pack.mcmeta: "Senko| by Toast"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: doggystart, doggyslow, doggyfast_soft, doggyfast_hard, doggycum, fhappy, blowjobintro, blowjobsuck
+  Источник(и): ResourcePackDS\New\Senko.zip
+
+[128] Skeleton-Jenny-Mod-Model.zip
+  Описание: Скин/модель: Skeleton | pack.mcmeta: "Epic comeback from septim_v also known as space_cr"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\jenny\Skeleton-Jenny-Mod-Model.rar
+
+[129] slime sex anim for jenny-691-1-1735448605.zip
+  Описание: Скин/модель: slime sex anim | pack.mcmeta: "made by shiftjm"
+  Ресурсы: текстур=1, моделей(.geo.json)=1, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart, attack0
+  Источник(и): ResourcePackDS\Animation\slime sex anim for jenny-691-1-1735448605.rar
+
+[130] Slime_Sex.zip
+  Описание: Скин/модель: Slime Sex (категория/путь: animations / jenny / Slime Sex) | pack.mcmeta: "made by shiftjm"
+  Ресурсы: текстур=1, моделей(.geo.json)=1, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart, attack0
+  Источник(и): ResourcePackOld\animations\jenny\Slime Sex\Slime_Sex.zip
+
+[131] Smatryashiy.zip
+  Описание: Скин/модель: Smatryashiy | pack.mcmeta: "Watcher"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\jenny\Smatryashiy.zip
+
+[132] SnowWoman.zip
+  Описание: Скин/модель: SnowWoman | pack.mcmeta: "ⒷⓎ GM⛧NG"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\New\SnowWoman.zip | ResourcePackWeb\SnowWoman.zip
+
+[133] Solar Flare for Jenny.zip
+  Описание: Скин/модель: Solar Flare | pack.mcmeta: "made by core, discord: coreaok"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobsuck, doggygoonbed, strip, null, doggywait, attack0, attack1
+  Источник(и): ResourcePackDS\New\Solar Flare for Jenny.zip | ResourcePackWeb\Solar_Flare_for_Jenny.zip
+
+[134] Solar Flare_ bunny Suit.zip
+  Описание: Скин/модель: Solar Flare  bunny Suit | pack.mcmeta: "(J_M)ⒷⓎ GMANG"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\New\Solar Flare_ bunny Suit.zip
+
+[135] Spice.zip
+  Описание: Скин/модель: Spice | pack.mcmeta: "(J_M)ⒷⓎ GMANG"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\jenny\Spice.zip | ResourcePackDS\New\Spice.zip | ResourcePackDS\downloads\jenny\Spice-Halloween-Jenny-Mod-Model.zip
+
+[136] Spider-Gwen.zip
+  Описание: Скин/модель: Spider-Gwen | pack.mcmeta: "Jenny as Spider Gwen | by Resident Shiba"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 37; ключевые действия: paizuri, blowjob, doggy, cum, ride, strip, idle, walk, run, attack; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackDS\downloads\jenny\Spider-Gwen.zip
+
+[137] Supreme Calamitas v2.zip
+  Описание: Скин/модель: Supreme Calamitas v2 | pack.mcmeta: "Supreme Calamitas| by Ishka"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\New\Supreme Calamitas v2.zip
+
+[138] Susie(FUTA).zip
+  Описание: Скин/модель: Susie(FUTA) (категория/путь: undertale-Deltarune / Jenny / Susie) | pack.mcmeta: "Jenny as Susie Deltarune | by Kxmoda"
+  Ресурсы: текстур=4, моделей(.geo.json)=2, звуков=106
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackOld\undertale-Deltarune\Jenny\Susie\Susie(FUTA).zip
+
+[139] Suzie.zip
+  Описание: Скин/модель: Suzie (категория/путь: undertale-Deltarune / Jenny / Susie) | pack.mcmeta: "Jenny as Susie Deltarune | by Kxmoda"
+  Ресурсы: текстур=4, моделей(.geo.json)=2, звуков=106
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackOld\undertale-Deltarune\Jenny\Susie\Suzie.zip
+
+[140] T-MILF69.zip
+  Описание: Скин/модель: T-MILF69 | pack.mcmeta: "T-MILF69 by LVOV"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\New\T-MILF69.zip
+
+[141] Team-Skull-Jenny-Mod-Model.zip
+  Описание: Скин/модель: Team-Skull (категория/путь: Pokemon / Jenny / Team Skull Jenny) | pack.mcmeta: "Turns Jenny into a Team Skull Grunt by Resident Neco arc"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackDS\downloads\jenny\Team-Skull-Jenny-Mod-Model.zip | ResourcePackOld\Pokemon\Jenny\Team Skull Jenny\Team Skull.zip
+
+[142] Threesome (Jenny & Zoey).zip
+  Описание: Скин/модель: Threesome (Jenny & Zoey) (категория/путь: animations / jenny / Threesome (Jenny & Zoey)) | pack.mcmeta: "[Experimental] Threesome with Jenny & Zoey | by @soorata_"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=1
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 39; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, blowjobthrust, blowjobcum, strip, null, doggygoonbed
+  Источник(и): ResourcePackOld\animations\jenny\Threesome (Jenny & Zoey)\Threesome (Jenny & Zoey).zip
+
+[143] Tifa_Lockhart_1.5.4b_black_hair.zip
+  Описание: Скин/модель: Tifa Lockhart 1.5.4b black hair (категория/путь: others / Tifa Lockhart) | pack.mcmeta: "Jenny as Tifa from FF7 | v1.5.4b black hair"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\others\Tifa Lockhart\Tifa_Lockhart_1.5.4b_black_hair.zip
+
+[144] Tiffy.zip
+  Описание: Скин/модель: Tiffy | pack.mcmeta: "Tiffy | by Sanche"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\New\Tiffy.zip
+
+[145] Tohru.zip
+  Описание: Скин/модель: Tohru | pack.mcmeta: "Tohru| by 4shyan"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\New\Tohru.zip | ResourcePackWeb\Tohru.zip
+
+[146] Trixie Colette.zip
+  Описание: Скин/модель: Trixie Colette (категория/путь: Brawl Stars / Jenny) | pack.mcmeta: "by _mikolop_"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\Brawl Stars\Jenny\Trixie Colette.zip
+
+[147] Tsunade (Naruto).zip
+  Описание: Скин/модель: Tsunade (Naruto) (категория/путь: Naruto / Tsunade (Naruto)) | pack.mcmeta: "Jenny » Tsunade from Naruto | by soorata_"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\Naruto\Tsunade (Naruto)\Tsunade (Naruto).zip
+
+[148] twin.zip
+  Описание: Скин/модель: twin (категория/путь: others / twin jenny) | pack.mcmeta: "Jenny as Twin | by scp999_n(my honest reaction, soplica enjoyer)"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\others\twin jenny\twin.zip
+
+[149] Undy-Jenny-Mod-Model.zip
+  Описание: Скин/модель: Undy | pack.mcmeta: "Undyne| by 4shyan Link:patreon.com/4shy"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\jenny\Undy-Jenny-Mod-Model.zip | ResourcePackWeb\undy-free.zip
+
+[150] Uro.zip
+  Описание: Скин/модель: Uro | pack.mcmeta: "Uro| by Ishka"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\New\Uro.zip
+
+[151] Valkyrie.zip
+  Описание: Скин/модель: Valkyrie | pack.mcmeta: "Jenny as Valkyrie | by Kxmoda"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 39; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, strip, null, doggygoonbed, doggywait, doggystart
+  Источник(и): ResourcePackDS\downloads\jenny\Valkyrie.zip
+
+[152] Vanessa.zip
+  Описание: Скин/модель: Vanessa | pack.mcmeta: "§Vanessa§| by ☯"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\New\Vanessa.zip
+
+[153] Vaporeon.zip
+  Описание: Скин/модель: Vaporeon (категория/путь: Pokemon / Jenny) | pack.mcmeta: "Jenny Vaporeon"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\Pokemon\Jenny\Vaporeon
+
+[154] Vault Girl.zip
+  Описание: Скин/модель: Vault Girl (категория/путь: Fallout / Vault Girl) | pack.mcmeta: "Vault Girl from Fallout | by Resident Neco Arc"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackOld\Fallout\Vault Girl\Vault Girl.zip
+
+[155] VD Jenny(2).zip
+  Описание: Скин/модель: VD Jenny(2) | pack.mcmeta: "aMakima Ellie by @y0vrux. Enjoy!a"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: НЕТ
+  Источник(и): ResourcePackDS\downloads\jenny\VD Jenny(2).zip
+
+[156] Vivian (1).zip
+  Описание: Скин/модель: Vivian (1) (категория/путь: OldOld) | pack.mcmeta: "Jenny as Vivian | by resident_femboy"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackDS\downloads\jenny\Vivian (1).zip | ResourcePackOld\OldOld\Vivian (1).zip
+
+[157] Wolffy.zip
+  Описание: Скин/модель: Wolffy (категория/путь: OldOld) | pack.mcmeta: "Wolffy by Resident Neco arc & a2.pink"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackOld\OldOld\Wolffy.zip
+
+[158] Yae-Miko-Jenny-Mod-Model.zip
+  Описание: Скин/модель: Yae-Miko (категория/путь: Genshin Impact / Yae Miko Genshin Impact) | pack.mcmeta: "Miko| by Toast"
+  Ресурсы: текстур=1, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackDS\downloads\jenny\Yae-Miko-Jenny-Mod-Model.zip | ResourcePackOld\Genshin Impact\Yae Miko Genshin Impact\Miko Jenny.zip
+
+[159] Zhu Yuan.zip
+  Описание: Скин/модель: Zhu Yuan (категория/путь: zenless zone zero / jenny / Zhu yuan jenny) | pack.mcmeta: "Jenny to Zhu Yuan | by Fre@k"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 39; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, strip, null, doggygoonbed, doggywait, doggystart
+  Источник(и): ResourcePackDS\downloads\jenny\Zhu Yuan.zip | ResourcePackDS\downloads\luna\Zhu Yuan.zip | ResourcePackWeb\Zhu_Yuan.zip
+
+[160] Zoey_Jenny.zip
+  Описание: Скин/модель: Zoey Jenny | pack.mcmeta: "Jenny as Zoey from @ZoeyIsTooSmall | by Sorata"
+  Ресурсы: текстур=3, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 37; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackWeb\Zoey_Jenny.zip
+
+[161] Дехьюstable.zip
+  Описание: Скин/модель: Дехьюstable (категория/путь: Genshin Impact / Jenny / Dehya) | pack.mcmeta: "Jenny to Dehya | by THE UGOLEK"
+  Ресурсы: текстур=4, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackDS\New\Дехьюstable.zip | ResourcePackWeb\Дехьюstable.zip | ResourcePackOld\Genshin Impact\Jenny\Dehya\Dehya.zip
+
+[162] мелоди.zip
+  Описание: Скин/модель: мелоди | pack.mcmeta: "Jenny to Mita | by Fre@k"
+  Ресурсы: текстур=4, моделей(.geo.json)=2, звуков=0
+  Свои анимации к скину: ДА
+  Описание анимаций: всего клипов: 38; ключевые действия: paizuri, blowjob, doggy, missionary, cum, ride, strip, idle, walk, run; примеры клипов: fhappy, blowjobintro, blowjobsuck, doggygoonbed, strip, null, doggywait, doggystart
+  Источник(и): ResourcePackDS\New\мелоди.zip
